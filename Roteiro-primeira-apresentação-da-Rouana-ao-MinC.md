@@ -52,6 +52,7 @@ _Demonstração com debate_
 Foi construído um roteiro e um formulário de homologação para ser distribuído entre servidores e técnicos do ministério da cultura e demais atores relevantes identificados pela SEFIC.
 
 [Roteiro de perguntas](https://github.com/lappis-unb/EcossistemasSWLivre/wiki/Rouana-Homologa%C3%A7%C3%A3o)  
+[Survey](link)
 
 - Aplicação do roteiro e resposta do formulário **(até 13/abril)**
 - Consolidação dos dados pelo Lappis e proposta de cenários para produção (percentual de pessoas com problemas resolvidos, quantidades de bugs críticos etc) **(até 20/abril)**
