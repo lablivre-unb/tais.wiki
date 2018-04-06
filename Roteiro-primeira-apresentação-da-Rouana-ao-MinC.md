@@ -17,7 +17,7 @@
 - Foram utilizadas duas ferramentas, o hubot-natural e o Rocket.Chat.
 - O Rocket.Chat foi escolhido como interface gráfica para a interação com o bot. Um dos principais motivos para sua escolha foi a comunidade open-source. 
 - A própria Rocket.Chat mantém também o hubot-natural, um framework para criação de bots. 
-- A facilidade del integração entre estas ferramentas e o suporte oferecido pelo Rocket.Chat para o hubot-natural levou à utilização destas tecnologias.
+- A facilidade de integração entre estas ferramentas e o suporte oferecido pelo Rocket.Chat para o hubot-natural levou à utilização destas tecnologias.
 
 # Funcionamento atual da Rouana
 
@@ -52,7 +52,7 @@ _Demonstração com debate_
 Foi construído um roteiro e um formulário de homologação para ser distribuído entre servidores e técnicos do ministério da cultura e demais atores relevantes identificados pela SEFIC.
 
 [Roteiro de perguntas](https://github.com/lappis-unb/EcossistemasSWLivre/wiki/Rouana-Homologa%C3%A7%C3%A3o)  
-[Survey](link)
+[Survey](https://goo.gl/forms/oz92vBvlO3ej3RmB3)
 
 - Aplicação do roteiro e resposta do formulário **(até 13/abril)**
 - Consolidação dos dados pelo Lappis e proposta de cenários para produção (percentual de pessoas com problemas resolvidos, quantidades de bugs críticos etc) **(até 20/abril)**
