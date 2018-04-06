@@ -52,7 +52,9 @@ _Demonstração com debate_
 Foi construído um roteiro e um formulário de homologação para ser distribuído entre servidores e técnicos do ministério da cultura e demais atores relevantes identificados pela SEFIC.
 
 [Roteiro de perguntas](https://github.com/lappis-unb/EcossistemasSWLivre/wiki/Rouana-Homologa%C3%A7%C3%A3o)  
+
 [Survey](https://goo.gl/forms/vUlA8TrHpQzj4uv52)
+
 [Questionário para registrar sugestões, novos conhecimentos para a Rouana](https://goo.gl/forms/rVJrymrszktBZ03F3)
 
 - Aplicação do roteiro e resposta do formulário **(até 13/abril)**
