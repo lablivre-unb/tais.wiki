@@ -53,6 +53,7 @@ Foi construído um roteiro e um formulário de homologação para ser distribuí
 
 [Roteiro de perguntas](https://github.com/lappis-unb/EcossistemasSWLivre/wiki/Rouana-Homologa%C3%A7%C3%A3o)  
 [Survey](https://goo.gl/forms/vUlA8TrHpQzj4uv52)
+[Questionário para registrar sugestões, novos conhecimentos para a Rouana](https://goo.gl/forms/rVJrymrszktBZ03F3)
 
 - Aplicação do roteiro e resposta do formulário **(até 13/abril)**
 - Consolidação dos dados pelo Lappis e proposta de cenários para produção (percentual de pessoas com problemas resolvidos, quantidades de bugs críticos etc) **(até 20/abril)**
