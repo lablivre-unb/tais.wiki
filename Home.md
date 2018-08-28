@@ -9,11 +9,23 @@ Tecnologia de Aprendizado Interativo Salic (TAIS) é a assistente virtual de inc
 - Produção 
 
 ## Homologações
-
+- [[v1.0 (hubot-natural)|Rouana-Homologação-v1.0]]
+- [[v2.0 (rasa)|Tais-Homologação-v2.0]]
 
 ## Apresentações
 
-[[Roteiro da primeira apresentação da Rouana ao MinC | roteiro-primeira-apresentacao-da-rouana-ao-minc]]
+- [[Roteiro da primeira apresentação da Rouana ao MinC | Roteiro-primeira-apresentação-da-Rouana-ao-MinC]]
 
+## Documentos
+
+- [[Termo de Abertura do Projeto|TAP-Rouanet-Bot]]
+
+## Roadmap
+
+- [ ] ...
+- [ ] ...
 
 ## Estudos
+
+- [[Estudo sobre ferramentas de bots|Estudo-sobre-ferramentas-de-bots]]
+- [[Estudo sobre melhores práticas de bots|Estudo-sobre-melhores-práticas-de-bots]]
