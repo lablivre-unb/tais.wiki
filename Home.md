@@ -4,8 +4,8 @@ Tecnologia de Aprendizado Interativo Salic (TAIS) é a assistente virtual de inc
 
 ## Ambientes
 
-- [Desenvolvimento](//rouana.dev.lappis.rocks)
-- [Homologação](//rouana.lappis.rocks)
+- [Desenvolvimento](//tais.dev.lappis.rocks)
+- [Homologação](//tais.lappis.rocks)
 - Produção 
 
 ## Homologações
