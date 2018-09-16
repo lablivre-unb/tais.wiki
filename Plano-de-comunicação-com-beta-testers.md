@@ -1,14 +1,24 @@
 # Aquisição
 - [Lista de participantes](https://docs.google.com/spreadsheets/d/15pJQMhIq6njhOdEmwSwy4ZldF80hTSYBLAN0NDd-2O4/edit#gid=0)
 
-# Primeiro contato
-Devemos tentar usar a forma de contato mais pessoal possível para acolher bem as pessoas e tranquilizá-las sobre o processo de beta-testing. Pontos que devemos esclarecer no primeiro contato:
+# Primeiro contato pelo Lappis
 
-- O Lappis/UnB em parceria com o MinC está desenvolvendo uma assistente virtual para atender cidadãos e proponentes dentro do universo da Lei de Incentivo à Cultura.
-- Fazer parte do grupo de beta-testing significa se disponibilizar para testar a assistente virtual periodicamente, no momento e local que melhor lhe convier. Basta ter um computador com acesso à internet.
-- É uma ótima oportunidade para ajudar o Ministério a atender melhor as pessoas.
+>Olá [NOME DA PESSOA],
+>
+>Agradecemos a sua disposição para participar do beta-teste e contribuir para o desenvolvimento da Taís, a assistent virtual do MinC. Esta é uma parceria entre o [LAPPIS/UnB](https://fga.unb.br/profile/lappis) e o Ministério para tirar dúvidas da população sobre o universo da Lei de Incentivo à Cultura.
+>
+>Fazer parte do grupo de beta-testing significa se disponibilizar para testar a assistente virtual periodicamente, no momento e local que melhor lhe convier. Basta ter um computador com acesso à internet. É uma ótima oportunidade para ajudar o Ministério a atender melhor as pessoas.
+>
+>**Para começar** visite [URL DO BETA]. O acesso é exclusivo, para entrar use as seguintes informações:
+	- usuário: [EMAIL DA PESSOA]
+	- senha: [VER SENHA NA TABELA DE ACESSO]	
+>
+>Seu *feedback* é fundamental para a evolução da Taís! Envie sugestões, críticas, recomendações e dúvidas para [EMAIL DE ACOMPANHAMENTO DO BETA]. Toda a contribuição é importante.
+>
+>Ocasionalmente, enviaremos avisos informando sobre atualizações e solicitando mais *feedback*.
+>
+>Atenciosamente,
+>
+>Equipe LAPPIS/UnB
 
-# Recepção dentro do grupo de beta-testers
-Acontece quando a pessoa topa participar e seu e-mail é cadastrado no grupo (dependendo do formato de comunicação que vamos definir).
-Devemos agradecer a participação da pessoa e informar que o acesso à versão beta da Taís é exclusivo e só é permitido para pessoas cadastradas pelo Lappis/UnB. Passaremos o link de acesso do beta e reforçaremos a ideia de que esperamos receber sugestões, recomendações e dúvidas por e-mail. As pessoas precisam ter clara a ideia de que todo feedback é importante.
-Por fim, precisamos avisar que, ocasionalmente, enviaremos avisos informando atualizações sobre assistente virtual e solicitaremos uma nova rodada de testes e feedback.
+```
