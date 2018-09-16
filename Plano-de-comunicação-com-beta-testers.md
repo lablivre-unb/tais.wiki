@@ -1,7 +1,5 @@
 # Aquisição
- - Receber dados de contato do Rômulo
- - Listar participantes dos testes do fluxo
- - Verificar sugestões de contato com os membros do Lappis
+- [Lista de participantes](https://docs.google.com/spreadsheets/d/15pJQMhIq6njhOdEmwSwy4ZldF80hTSYBLAN0NDd-2O4/edit#gid=0)
 
 # Primeiro contato
 Devemos tentar usar a forma de contato mais pessoal possível para acolher bem as pessoas e tranquilizá-las sobre o processo de beta-testing. Pontos que devemos esclarecer no primeiro contato:
