@@ -8,9 +8,10 @@ Tecnologia de Aprendizado Interativo Salic (TAIS) é a assistente virtual de inc
 - [Homologação](//tais.lappis.rocks)
 - Produção 
 
-## Homologações
-- [[v1.0 (hubot-natural)|Rouana-Homologação-v1.0]]
-- [[v2.0 (rasa)|Tais-Homologação-v2.0]]
+## Homologações e Betas
+- [[1.0.0 (hubot-natural)|Rouana-Homologação-v1.0]]
+- [[2.0.0 (rasa)|Tais-Homologação-v2.0]]
+  - [[Processo de Beta|Plano-de-comunicação-com-beta-testers]]
 
 ## Apresentações
 
