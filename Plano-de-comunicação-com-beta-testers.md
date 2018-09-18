@@ -9,7 +9,7 @@
 >
 >Fazer parte do grupo de beta-testing significa se disponibilizar para testar a assistente virtual periodicamente, no momento e local que melhor lhe convier. Basta ter um computador com acesso à internet. É uma ótima oportunidade para ajudar o Ministério a atender melhor as pessoas.
 >
->**Para começar** visite [tais.lappis.rocks](tais.lappis.rocks). O acesso é exclusivo, para entrar use as seguintes informações:
+>**Para começar** visite tais.lappis.rocks. O acesso é exclusivo, para entrar use as seguintes informações:
 >  - usuário: [EMAIL DA PESSOA]
 >  - senha: [VER SENHA NA TABELA DE ACESSO]	
 >
