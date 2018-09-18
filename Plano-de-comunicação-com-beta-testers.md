@@ -5,7 +5,7 @@
 
 >Olá [NOME DA PESSOA],
 >
->Agradecemos a sua disposição para participar do beta-teste e contribuir para o desenvolvimento da Taís, a assistente virtual do MinC. Esta é uma parceria entre o [LAPPIS/UnB](https://fga.unb.br/profile/lappis) e o Ministério para tirar dúvidas da população sobre o universo da Lei de Incentivo à Cultura.
+>Agradecemos a sua disposição para participar do beta-teste e contribuir para o desenvolvimento da Taís, a assistente virtual do MinC. Esta é uma parceria entre o [LAPPIS/UnB](https://fga.unb.br/lappis/apresentacao) e o Ministério para tirar dúvidas da população sobre o universo da Lei de Incentivo à Cultura.
 >
 >Fazer parte do grupo de beta-testing significa se disponibilizar para testar a assistente virtual periodicamente, no momento e local que melhor lhe convier. Basta ter um computador com acesso à internet. É uma ótima oportunidade para ajudar o Ministério a atender melhor as pessoas.
 >
