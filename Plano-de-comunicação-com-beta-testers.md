@@ -9,9 +9,9 @@
 >
 >Fazer parte do grupo de beta-testing significa se disponibilizar para testar a assistente virtual periodicamente, no momento e local que melhor lhe convier. Basta ter um computador com acesso à internet. É uma ótima oportunidade para ajudar o Ministério a atender melhor as pessoas.
 >
->**Para começar** visite [URL DO BETA]. O acesso é exclusivo, para entrar use as seguintes informações:
-	- usuário: [EMAIL DA PESSOA]
-	- senha: [VER SENHA NA TABELA DE ACESSO]	
+>**Para começar** visite [tais.lappis.rocks](tais.lappis.rocks). O acesso é exclusivo, para entrar use as seguintes informações:
+>  - usuário: [EMAIL DA PESSOA]
+>  - senha: [VER SENHA NA TABELA DE ACESSO]	
 >
 >Seu *feedback* é fundamental para a evolução da Taís! Envie sugestões, críticas, recomendações e dúvidas para tais.betateste@gmail.com. Toda a contribuição é importante.
 >
@@ -37,5 +37,5 @@
 
 # Decisões em aberto
 - Seção no site para agradecer e nomear participantes do beta-teste?
-		- Quais os riscos? Os participantes podem saber exatamente quem está participando?
-		- Como a SEFIC enxerga isso?
+  - Quais os riscos? Os participantes podem saber exatamente quem está participando?
+  - Como a SEFIC enxerga isso?
