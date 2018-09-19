@@ -36,3 +36,37 @@ formação de plateia
 * valor do ingresso
 * como fazer prestação de contas?
 
+
+## Sugestões
+
+1.       Qual é a diferença entre patrocínio e doação?
+2.       Como faço para doar?
+3.       Como faço para patrocinar?
+4.       Existe valor mínimo da doação?
+5.       Existe valor mínimo para o patrocínio?
+6.       Como faço para pagar minha doação?
+7.       Como faço para pagar meu patrocínio?
+8.       O que acontece se eu não pagar minha doação?
+9.       O que acontece se eu não pagar meu patrocínio?
+10.   O que acontece se eu pagar fora do ano fiscal?
+11.   Corro o risco de cair na "malha fina"?
+12.   O que é incentivo fiscal a projetos culturais?
+13.   Qual o benefício da doação ou patrocínio?
+14.   Qualquer pessoa pode doar ou patrocinar?
+15.   Quanto eu posso doar ou patrocinar?
+16.   Eu pago alguma coisa pela doação ou patrocínio do meu próprio bolso?
+17.   Como terei comprovada a doação ou patrocínio?
+18.   Como sei que meu pagamento será direcionado corretamente para o projeto que eu quero?
+19.   Quais informações são necessárias para doação ou patrocínio?
+20.   Qual a data limite para doar ou patrocinar?
+21.   Quem tem o benefício fiscal?
+22.   Posso doar mais que 6% do meu imposto de renda?
+23.   Posso doar menos de 6% do meu imposto de renda?
+24.   Como sei quanto é 6% do valor do meu imposto de renda?
+25.   Em quais determinações encontramos a validação do processo de incentivo fiscal a pessoa que destinam parte do IR a projetos culturais?
+26.   O que é recebo de mecenato?
+27.   Como vou receber o recibo de mecenato?
+28.   Como o valor da doação será lançado na minha declaração?
+29.   Receberei o incentivo mesmo se eu não tiver saldo de imposto a pagar na próxima declaração?
+30.   Se eu tiver imposto a pagar receberei o incentivo?
+31.   Se no próximo ano eu fizer declaração no modelo simplificado?
