@@ -6,4 +6,4 @@ Descrição:
 
 Pontos de melhoria
 
-- Inserir o fluxo ("O que você sabe?") -  alguns usuários, quando a TAIS entra em um fluxo de exceção, pergunta "o que você sabe?" 
+- Inserir o fluxo ("O que você sabe?") -  alguns usuários, quando a TAIS entra em um fluxo de exceção, pergunta "o que você sabe?" - Usuários que fizeram essa pergunta (ID 7)
