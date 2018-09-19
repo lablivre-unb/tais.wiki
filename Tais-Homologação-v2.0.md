@@ -8,7 +8,7 @@
 
 * Inserir o fluxo ("O que você sabe?") -  alguns usuários, quando a TAIS entra em um fluxo de exceção, pergunta "o que você sabe?" - Usuários que fizeram essa pergunta (ID 7)
 
-* Saudação - não esperar do usuario a saudação inicial. pode sair do fluxo ( A pessoa já fala oi e joga a pergunta e depois nao consegue voltar pro fluxo). ID 13: "Olá Taís, gostaria de saber o que é democratização do acesso e formação de plateia."
+* Saudação - não esperar do usuario a saudação inicial. pode sair do fluxo ( A pessoa já fala oi e joga a pergunta e depois nao consegue voltar pro fluxo). ID 13: "Olá Taís, gostaria de saber o que é democratização do acesso e formação de plateia.", "Olá Taís! Gostaria de entender o que é a Lei Rouanet"
 
 ## Questões não mapeadas
 
@@ -35,5 +35,4 @@
 formação de plateia
 * valor do ingresso
 * como fazer prestação de contas?
-
 
