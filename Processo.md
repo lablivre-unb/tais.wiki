@@ -19,7 +19,7 @@ Aqui você encontra os passos para verificar se o bot está on-line e com seu co
 
 ## Papel do Monitor
 
-O papel do monitor está descrito [aqui](https://github.com/lappis-unb/rouana/wiki/Plano-de-comunica%C3%A7%C3%A3o-com-beta-testers)
+O papel do monitor está descrito [aqui](https://github.com/lappis-unb/rouana/wiki/Plano-de-comunica%C3%A7%C3%A3o-com-beta-testers#a-partir-da-segunda-semana)
 
 * Essa é a escala de monitores:
 
