@@ -10,6 +10,9 @@
 
 * Saudação - não esperar do usuario a saudação inicial. pode sair do fluxo ( A pessoa já fala oi e joga a pergunta e depois nao consegue voltar pro fluxo). ID 13: "Olá Taís, gostaria de saber o que é democratização do acesso e formação de plateia.", "Olá Taís! Gostaria de entender o que é a Lei Rouanet"
 
+* Está entrando bastante na resposta "denuncia", principalmente nos fluxos de pessoas mais avançadas
+
+* 
 ## Questões não mapeadas
 
 * Como funciona a captação pessoa física?
