@@ -169,4 +169,273 @@ Você quer falar sobre isso? (Sim ou Não)
 
 **Título**: curiosidades falar sobre projetos
 
-**Mensagens**: Maravilha! É bom saber que você quer entender mais sobre propostas e projetos
+**Mensagem**: Maravilha! É bom saber que você quer entender mais sobre propostas e projetos
+
+---
+
+## Geral
+
+### Mensagens
+**Título**: cumprimentar
+
+**Resposta**: Oi eu sou a Taís, assistente virtual do minc, e estou aqui para te ajudar a 
+
+esclarecer dúvidas sobre a Lei Rouanet, Posso também solucionar problemas de proposta e projeto
+
+---
+
+**Título**: definir perfil
+
+**Resposta**: 
+
+Você prefere conversar sobre criação e andamento de projetos, ou 
+
+prefere falar mais sobre a Lei Rouanet?
+
+---
+
+**Título**: explicar definicao perfil
+
+**Resposta**: Se você quiser saber mais sobre a lei Rounet, nós podemos descobrir juntos sobre como ela foi criada
+
+o que ela proporciona, de onde vem o dinheiro usado na lei, e coisas afins.
+
+Se você preferir falar sobre criação e andamento de projetos, podemos analisar onde a sua dúvida se encaixa.
+
+Por exemplo, talvez você queira saber mais sobre como funciona um andamento de projeto, ou como submeter um projeto, entre outras.
+
+Do que você prefere conversar?
+
+---
+
+**Título**: nova proposta
+
+**Resposta**: Você já começou a trabalhar em uma nova proposta de projeto? (Sim ou Não)
+
+---
+
+**Título**: duvida execucao
+
+**Resposta**: Você tem dúvida em relação à captação de verba e execução do 
+
+projeto? (Sim ou Não)
+
+---
+
+**Título**: conhece processo
+
+**Resposta**: Você sabe como funciona o andamento de um projeto de incentivo a 
+
+cultura? (Sim ou Não)
+
+---
+
+**Título**: cadastro salic
+
+**Resposta**: Você já tem cadastro no SALIC? (Sim ou Não)
+
+---
+
+**Título**: despedir
+
+**Resposta**: Espero que eu tenha conseguido esclarecer suas dúvidas. 
+
+Ainda estou em fase de teste, a cada dia aprendo mais com as conversas que tenho com vocês, 
+
+se surgir alguma dúvida, não hesite, volte aqui
+
+Até mais!
+
+---
+
+**Título**: submissao de projetos
+
+**Resposta**: Tudo bem. Aqui vai um resumo do processo:
+
+A pessoa responsável, chamada de proponente, insere uma proposta cultural no Sistema de Apoio às Leis de Incentivo à Cultura (Salic), de forma eletrônica.
+
+Essa proposta é analisada pelo MinC. Se for aprovada, autoriza o proponente a captar recursos.
+
+Assim que o valor mínimo for captado, o proponente pode começar a executar o projeto.
+
+---
+
+**Título**: definir contexto
+
+**Resposta**: Onde sua pergunta se encaixa melhor:
+
+1. Processo e estado do projeto
+
+2. Preenchimento de proposta
+
+3. Datas e Prazos
+
+4. Erros do SALIC
+
+5. Não sei bem onde se encaixa
+
+---
+
+**Título**: aviso
+
+**Resposta**: Para eu ser mais eficiente na solução da sua dúvida vou fazer algumas perguntas.
+
+Você já preencheu uma proposta? (Sim ou Não)
+
+---
+
+**Título**: introduzir execucao
+
+**Resposta**: Eu ainda não aprendi a falar sobre um projeto que está em Execução ou 
+
+em Prestação de Contas. Ainda estou aprendendo :|
+
+Em breve eu poderei responder sua dúvida. 
+
+Neste momento, eu recomendo que vocẽ entre em contato com as equipes da SEFIC:
+
+Execução: acompanhamento.incentivo@cultura.gov.br
+
+Prestação de Contas: prestacaodecontas.incentivo@cultura.gov.br
+
+---
+
+**Título**: ja eh proponente
+
+**Resposta**: Você já tem um proponente cadastrado? (Sim ou Não)
+
+---
+
+**Título**: cadastro proponente introduzir contexto
+
+**Resposta**: Maravilha!
+
+Agora eu posso tentar esclarer algumas de suas dúvidas
+
+---
+
+**Título**: cadastro salic video
+
+**Resposta**: O Salic é o Sistema de Apoio às Leis de Incentivo à Cultura, e é por 
+
+ele que você cadastra a proposta e a acompanha
+
+Se você encontrar dificuldades no momento do cadastro, pode assistir 
+
+este vídeo, nele você pode observar o passo a passo para se cadastrar:
+
+https://youtu.be/rMGEZyIr1U8
+
+Caso você não possa ver o vídeo, eu posso te explicar. Quer que eu te explique? (Sim ou Não)
+
+---
+
+**Título**: explicar cadastro salic
+
+**Resposta**: A primeira coisa que você deve fazer é acessar o SALIC no site http://salic.cultura.gov.br
+
+Então no formulário inicial, onde pede login e senha, você deve
+
+clicar na opção "Não sou cadastrado", logo abaixo
+
+Preencha todos os campos corretamente, todos eles são obrigatórios.
+
+E depois clique em "Cadastrar"
+
+Agora aguarde a chegada de um e-mail de confirmação. Este vai conter 
+
+uma senha temporária
+
+É interessante você alterar esta senha, por isso, no seu primeiro 
+
+acesso, vá em "Usuário > Alterar Senha", para mudar a mesma
+
+Agora que você já se cadastrou, o próximo passo cadastrar um proponente
+
+---
+
+**Título**: cadastro salic apos video
+
+**Resposta**: Espero que o vídeo tenha ajudado
+
+Agora que você já se cadastrou, o próximo passo cadastrar um proponente
+
+---
+
+**Título**: inscricao proponente
+
+**Resposta**: Para inscrever um proponente, ou se tornar um proponente, você deve:
+
+Acessar o SALIC e efetuar o login
+
+Clique em Administrativo e depois em cadastrar proponente. OU acesse esse link http://salic.cultura.gov.br/agente/agentes/incluiragente;
+
+Se você for uma pessoa física você precisa atuar na área cultural.
+
+Caso você seja uma pessoa jurídica pública tem que atuar na área de administração indireta ou uma pessoa jurídica privada com ou sem fins lucrativos.
+
+---
+
+**Título**: introduzir contexto nova proposta
+
+**Resposta**: Que bom! É sempre bom trabalhar em novos projetos culturais
+
+Se você quiser, posso tirar algumas de suas dúvidas para te ajudar neste novo projeto
+
+---
+
+**Título**: introduzir contexto nao execucao
+
+**Resposta**: Então suas dúvidas devem ser sobre as outras etapas do processo
+
+Vamos saná-las juntos? (Sim ou Não)
+
+---
+
+**Título**: mais alguma pergunta
+
+**Resposta**: Você possui mais alguma dúvida? (Sim ou Não)
+
+---
+
+**Título**: escolheu contexto errado
+
+**Resposta**: Talvez sua dúvida esteja em alguma das outras áreas
+
+---
+
+**Título**: explicar contextos
+
+**Resposta**: Na categoria "Processo" eu responderei a respeito 
+
+do fluxo de submissão do seu projeto, e o sobre o estado dele.
+
+Em "Preenchimento" eu vou tirar dúvidas sobre o 
+
+preenchimento de propostas no Salic, campos em que você possa ter 
+
+dúvidas, ou como você pode preencher
+
+Agora, em Datas e Prazos, eu consigo falar sobre prazos importantes 
+
+para a aceitação e execução do seu projeto.
+
+Por último, em erros do SALIC, posso falar sober eventuais erros que 
+
+ocorrem durante a utilização do sistema.
+
+Já que te expliquei, vou te dar as opçẽs de novo 
+
+---
+
+**Título**: ainda nao aprendi
+
+**Resposta**: Eu ainda não aprendi a falar sobre este tópico =/
+
+Em breve eu poderei responder sua dúvida
+
+Neste momento, eu recomendo que vocẽ entre em contato com as equipes da SEFIC: 
+
+http://rouanet.cultura.gov.br/fale-conosco/
+
+---
