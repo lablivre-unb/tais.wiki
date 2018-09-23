@@ -1,8 +1,6 @@
-# Mensagens da Taís
-
 Segue todas as mensagens que a Taís é capaz de enviar:
 
-## Curiosidades
+# Curiosidades
 
 ### Perguntas e Respostas
 
@@ -173,7 +171,7 @@ Você quer falar sobre isso? (Sim ou Não)
 
 ---
 
-## Geral
+# Geral
 
 ### Mensagens
 **Título**: cumprimentar
