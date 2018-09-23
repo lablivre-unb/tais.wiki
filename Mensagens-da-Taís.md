@@ -1,4 +1,4 @@
-## Mensagens da Taís
+# Mensagens da Taís
 
 Segue todas as mensagens que a Taís é capaz de enviar:
 
