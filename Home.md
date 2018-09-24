@@ -15,6 +15,13 @@ Tecnologia de Aprendizado Interativo Salic (TAIS) é a assistente virtual de inc
   - [[Instalação do Livechat|Instalação-do-Livechat-de-Produção]]
   - [[Processo de Monitoramento do Beta|Processo-de-Monitramento-do-Beta]]
 
+## Conteúdo da Taís
+ - [[Conteúdo atual|Mensagens-da-Taís]]
+ - [[Novos tópicos para inserir no futuro]]
+ - [[Sinônimos de tópicos existentes]]
+ - [[Intents classificados errado]]
+ - [[Tópicos complicados para avaliar]]
+
 ## Apresentações
 
 - [[Roteiro da primeira apresentação da Rouana ao MinC | Roteiro-primeira-apresentação-da-Rouana-ao-MinC]]
@@ -22,11 +29,6 @@ Tecnologia de Aprendizado Interativo Salic (TAIS) é a assistente virtual de inc
 ## Documentos
 
 - [[Termo de Abertura do Projeto|TAP-Rouanet-Bot]]
-
-## Roadmap
-
-- [ ] ...
-- [ ] ...
 
 ## Estudos
 
