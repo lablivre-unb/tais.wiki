@@ -1,4 +1,10 @@
-Segue todas as mensagens que a Taís é capaz de enviar:
+## Última Atualização
+
+|Data|Versão da Taís|
+|----|--------------|
+|21/09/18|2.0.1|
+
+Segue todas as mensagens que a Taís é capaz de enviar. As mensagens estão classificadas por tópicos.
 
 # Curiosidades
 
