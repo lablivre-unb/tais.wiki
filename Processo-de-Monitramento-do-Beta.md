@@ -1,4 +1,4 @@
-# Processo de Monitramento do Beta
+# Processo de Monitoramento do Beta
 
 Aqui você encontra os passos para verificar se o bot está on-line e com seu comportamento correto.
 
