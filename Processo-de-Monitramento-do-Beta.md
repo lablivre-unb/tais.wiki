@@ -10,6 +10,30 @@ Aqui você encontra os passos para verificar se o bot está on-line e com seu co
   * Se o bot não estiver conectado acesse a nossa instância da Rocket.Chat [taischat](https://taischat.lappis.rocks)
   * Verfique se o bot está online, caso não esteja resolva o problema ou entre em contato com os responsáveis.
 
+Se o bot estiver offline e deslogado na instancia da Rocket.Chat deve-se:
+
+### Timeout do bot
+
+Verifique se toda a stack do gitlab foi executada corretamente;
+
+* Acesse o [service do bot](https://gitlab.com/lappis-unb/services/rouana);
+* Caso tenha falhado reinicie a stack clicando em **CI/CD**->**pipelines**->**failed** (última execução);
+* Se o problema persistir verique o tópico **Bot está offline** abaixo;
+
+
+### Bot está offline
+
+* Acesse o [rancher](rancher.lappis.rocks)
+* Acesse o ambiente adequado (Development ou Production);
+* Clique na stack desejada `TAIS`;
+* Clique em `tais`;
+* Verficar se o container do bot está sendo executado caso `Stopped` ou ` Starting` está parado, caso `Started` está funcionando;
+* Caso o container esteja funcionado, reinicie o container;
+* Caso o container não esteja funcionando inicie o container.
+
+Independete do problema ou se foi resolvido ou não, avise o time do status e das ações tomadas.
+
+
 ## Acessar mensagens do bot
 
 * Acesse a nossa instancia da Rocket.chat [taischat](https://taischat.lappis.rocks)
