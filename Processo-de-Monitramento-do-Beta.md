@@ -13,7 +13,7 @@ Aqui você encontra os passos para verificar se o bot está on-line e com seu co
 ## Acessar mensagens do bot
 
 * Acesse a nossa instancia da Rocket.chat [taischat](https://taischat.lappis.rocks)
-  * Clieque nos 3 pontos e acesse o menu de `livechat`
+  * Clique nos 3 pontos e acesse o menu de `livechat`
   * Clique em `bate-papos atuais`
   * Será mostrado todas as conversas do bot.
 
