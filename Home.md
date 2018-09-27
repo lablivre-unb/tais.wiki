@@ -18,8 +18,8 @@ Tecnologia de Aprendizado Interativo Salic (TAIS) é a assistente virtual de inc
 ## Conteúdo da Taís
  - [[Conteúdo atual|Mensagens-da-Taís]]
  - [[Novos tópicos para inserir no futuro]]
- - [[Sinônimos de tópicos existentes]]
  - [[Intents classificados errado]]
+ - [[Sinônimos de tópicos existentes]]
  - [[Tópicos complicados para avaliar]]
 
 ## Apresentações
