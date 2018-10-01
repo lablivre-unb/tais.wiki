@@ -40,8 +40,12 @@
 5. Entrega da Taís para a Produção
 - Requisição do ambiente de produção junto ao MinC
 - Levantamento do ambiente de produção
-- 
 
-1. Estudo de melhoria do Rasa
+6. Estudo de melhoria do Rasa
+- Estudar policies e pipelines do rasa
+- Estudar melhoria da estrutura de histórias
+- Melhorar estrutura de respostas para melhor treinamento da engine de diálogos
 
-1. Estudo de melhoria do Rocketchat
+7. Estudo de melhoria do Rocketchat
+- Automatizar configuração do rocket.chat para aceitar conexões via livechat
+- Melhorar real time sdk para fazer o connector do rasa
