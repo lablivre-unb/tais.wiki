@@ -49,4 +49,4 @@ O papel do monitor está descrito [aqui](https://github.com/lappis-unb/rouana/wi
 
 |17/09~24/09|24/09~01/10|01/10~08/10|08/10~15/10|15/10~22/10|
 |---|---|---|---|---|
-|Arthur Temporim|Gabriela Guedes|Kamilla Costa|Bruna Pinos|Matheus Miranda|
+|Arthur Temporim|Gabriela Guedes|Bruna Pinos|Kamilla Costa|Matheus Miranda|
