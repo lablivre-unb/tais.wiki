@@ -34,3 +34,7 @@ Tecnologia de Aprendizado Interativo Salic (TAIS) é a assistente virtual de inc
 
 - [[Estudo sobre ferramentas de bots|Estudo-sobre-ferramentas-de-bots]]
 - [[Estudo sobre melhores práticas de bots|Estudo-sobre-melhores-práticas-de-bots]]
+
+## Entregas para o MinC
+
+- [[Julho 2018 - Setembro 2018|Relatório-de-Entrega-Julho-a-Setembro-2018]]
