@@ -155,3 +155,4 @@ Tópicos distintos de todos os anteriores.
 |135|Processo|1|um projeto pode ser executado antes de ser homologado pela cnic?|
 |136|Processo|1|É obrigatória realizar a formação de plateia no projeto?|
 |137|Processo|1|é necessário comprovar experiência cultural para ser proponente?|
+|138|Processo|8|pessoa física pode propor?|
