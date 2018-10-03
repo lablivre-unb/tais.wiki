@@ -16,8 +16,8 @@ Perguntas mais gerais sobre a Lei Rouanet e curiosidades sobre projetos, dinheir
 
 Tópicos distinto de todos os anteriores.
 
-|Tópico|Quant. de pedidos|Exemplo de pergunta|Issue|
-|--- | :---: | --- | :---: |
+|Tópico|Pedidos|Exemplo de pergunta|Issue|
+| :---: | :---: | --- | :---: |
 |Aleatório|1|"Corro o risco de cair na ""malha fina""?"|
 |Aleatório|1|Em quais determinações encontramos a validação do processo de incentivo fiscal a pessoa que destinam parte do IR a projetos culturais?|
 |Aleatório|1|O que é recebo de mecenato?|
