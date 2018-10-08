@@ -4,7 +4,7 @@
 |Como iniciar um projeto|||||||
 |Tenho uma banda de musica posso propor um projeto |||||||
 |Como cadastrar uma proposta ? |||||||
-|Quaias as vantagens de ser incentivado?|||||||
+|Quais as vantagens de ser incentivado?|||||||
 |agente publico pode enviar propostas?|||||||
 |quantos projetos tem no salic|||||||
 |qual as vantagens que eu proponente teria na redução de imposto de renda como intentador? |||||||
