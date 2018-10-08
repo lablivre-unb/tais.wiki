@@ -9,7 +9,7 @@
 - [[2.0.0 (rasa)|Tais-Homologação-v2.0]]
   - [[Processo de Beta|Plano-de-comunicação-com-beta-testers]]
   - [[Instalação do Livechat|Instalação-do-Livechat-de-Produção]]
-  - [[Processo de Monitoramento do Beta|Processo-de-Monitramento-do-Beta]]
+  - [[Processo de Monitoramento do Beta|Processo-de-Monitoramento-do-Beta]]
 
 ### Conteúdo da Taís
  - [[Conteúdo atual|Mensagens-da-Taís]]
