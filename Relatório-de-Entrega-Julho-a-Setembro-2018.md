@@ -17,7 +17,7 @@
 1. Estabilização do Ambiente
 - Atualização do Rocekt.Chat para inclusão da funcionalidade de "digitando"
 - Atualização do Rasa
-- Finalização do connector DDP, para total conexção Real Time
+- Finalização do connector DDP, para total conexão Real Time
 
 2. Finalizar Fluxo Inicial
 - Condução dos testes internos
