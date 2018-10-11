@@ -16,4 +16,3 @@
 | Como funciona a modal do sistema? | A primeira vista parece muito técnico e específico ||||||
 | Em quais determinações encontramos a validação do processo de incentivo fiscal a pessoa que destinam parte do IR a projetos culturais? | *Não consigo nem entender a pergunta* - Maia ||||||
 | Por que o Iphan eventualmente não cumpre os prazos normativos? Tem sido muito complicado trabalhar com patrimônio. |  Requer se pronunciar sobre a performance de um órgão vinculado ||||||
-| quantos projetos tem no salic |||||||
