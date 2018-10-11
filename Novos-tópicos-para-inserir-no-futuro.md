@@ -1,20 +1,12 @@
 Os tópicos estão divididos em 4 conjuntos:
 
-* **Capital**
+* **Capital:** Todas as perguntas relacionadas à dinheiro de projetos.
 
-Todas as perguntas relacionadas à dinheiro de projetos.
+* **Processo:** Questões normalmente relacionadas com SALIC, prazos e como efetuar o andamento da proposta.
 
-* **Processo**
+* **Lei Rouanet:** Perguntas mais gerais sobre a Lei Rouanet e curiosidades sobre projetos, dinheiro de projetos, projetos em destaques, etc.
 
-Questões normalmente relacionadas com SALIC, prazos e como efetuar o andamento da proposta.
-
-* **Lei Rouanet**
-
-Perguntas mais gerais sobre a Lei Rouanet e curiosidades sobre projetos, dinheiro de projetos, projetos em destaques, etc.
-
-* **Aleatório**
-
-Tópicos distintos de todos os anteriores.
+* **Aleatório:** Tópicos distintos de todos os anteriores.
 
 |ID|Tópico|Quant. de pedidos|Exemplo de pergunta|Issue|
 | :---: | :---: | :---: | --- | :---: |
