@@ -10,6 +10,7 @@
   - [[Processo de Beta|Plano-de-comunicação-com-beta-testers]]
   - [[Instalação do Livechat|Instalação-do-Livechat-de-Produção]]
   - [[Processo de Monitoramento do Beta|Processo-de-Monitoramento-do-Beta]]
+  - [[Processo de Manutenção da Tais|Manutenção-Tais]]
 
 ### Conteúdo da Taís
  - [[Conteúdo atual|Mensagens-da-Taís]]
