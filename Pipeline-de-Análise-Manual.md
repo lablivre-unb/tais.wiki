@@ -19,40 +19,42 @@ Cheque o menu lateral para pegar os links. As credênciais dos serviços devem s
 
 Para cada conversa que você escolher para analisar. Você deve analisar os seguintes pontos:
 
-1. Pergunta com retorno coerente (perguntas que foram respondidas corretamente);
+**Pergunta com retorno coerente (perguntas que foram respondidas corretamente);**
 
 Esta não precisa ser registrada, pois é o comportamento esperado.
 
 
-2. Pergunta sem retorno coerente (perguntas que foram respondidas com conteúdo de outra intent);
+**Pergunta sem retorno coerente (perguntas que foram respondidas com conteúdo de outra intent);**
 
 Esta deve ser registrada em [[Intents classificados errados|Intents-classificados-errado]]. Neste caso
 para saber o `Intent esperado`, você pode consultar a equipe ou os arquivos de intent.
 
 
-3. Perguntas realizadas que a Taís não sabe responder (perguntas que ainda não estão na base de conteúdo da Taís);
+**Perguntas realizadas que a Taís não sabe responder (perguntas que ainda não estão na base de conteúdo da Taís);**
 
 Estas devem ser resistradas em [[Novos tópicos para inserir no futuro|Novos-tópicos-para-inserir-no-futuro]]
 
 
-4. Observação de problemas no fluxo (situações em que o usuário não seguiu o fluxo de conversa da Taís);
+**Observação de problemas no fluxo (situações em que o usuário não seguiu o fluxo de conversa da Taís);**
 
 Estas devem ser colocadas em [[Sugestões de Fluxo|Sugestões-de-Fluxo]]
 
-5. Erros Ortográficos encontrados;
+**Erros Ortográficos encontrados;**
 
 Estes devem ser reportados em issues deste repositório.
 
 
-6. Sinônimos (as perguntas que o usuário fez que já existem, mas expressam uma forma gramatical diferente).
+**Sinônimos (as perguntas que o usuário fez que já existem, mas expressam uma forma gramatical diferente).**
 
 Estas devem ser registradas em [[Sinônimos de tópicos existentes|Sinônimos-de-tópicos-existentes]]
 
+### Fluxos de Erro
 
+Ao anotar os resultados, é interessante saber se:
 
-3. Respondeu aos questionamentos da Taís? (sim, não, parcialmente);
+1. Usuário começou com cumprimento;
+1. Respondeu aos questionamentos da Taís? Ou só ignorou o que a Taís falou;
+1. Perguntas realizadas sem interação, ou seja, sem estar no fluxo;
 
-4. Usuário começou com cumprimento (sim, não);
-5. Perguntas realizadas sem interação (perguntas em que o usuário não seguiu o fluxo da Taís);
-
+Caso caia em algum desses casos a Taís pode apresentar erros esperados, pois o usuário não seguiu o fluxo.
 
