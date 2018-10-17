@@ -1,11 +1,5 @@
 # Pipeline de Análise Manual
 
-## Overview
-
-1. Coleta dos dados
-2. Análise por conversa
-3. Registro dos Resultados
-
 ## Coleta dos dados
 
 Para pegar os dados de conversa, você deve acessar o `rocketchat` como o usuário da Taís e ver as conversas do `livechat`. Isto pode ser feito nos ambientes:
