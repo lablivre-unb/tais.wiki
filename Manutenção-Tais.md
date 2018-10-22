@@ -2,7 +2,7 @@ Estes passos devem ser realizados quando a Tais estiver em processo de manutenç
 
 #### Passos para configurar a página de manutenção na TAIS
 
-- Entrar no django admin na rota '/admin'. **Ex:** tais.lapis.rocks/admin
+- Entrar no django admin na rota '/admin'. **Ex:** tais.lappis.rocks/admin
 - Criar um objeto do tipo `Maintainances`, indo em adicionar e depois em `salvar`.
 - Edite o objeto criado indo em `Maintainances -> Maintainance Period`.
 - Dentro da página de edição do objeto basta `marcar/desmarcar` o atributo 'Set maintainance page' para `ativar/desativar` a página de manutenção.
