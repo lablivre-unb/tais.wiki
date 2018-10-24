@@ -40,6 +40,10 @@ Exemplo de Intent:
 7. Teste
 8. Se for eficiente,sua Intent está pronta!
 
+
+## Como as intents são identificadas no RasaNLU
+
+
 ## Referências:
 [How intent classification works in NLU](https://mrbot.ai/blog/natural-language-processing/understanding-intent-classification/)
 
