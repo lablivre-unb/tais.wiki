@@ -30,6 +30,16 @@ Exemplo de Intent:
 * registrar denuncia
 * projeto ilegal
 
+## Passo a Passo:
+1. Pense em como o usuário perguntaria sobre aquele tema;
+2. Escreva uma pergunta curta (sem acentos, em letras minúsculas, sem sinais de pontuação);
+3. Tente ao máximo não repetir pronomes ou formas de perguntar nos exemplos da Intent;
+4. Balanceie uma pergunta com uma palavra chave;
+5. Faça este mesmo procedimento para os próximos exemplos;
+6. Análise como esta Intent afeta as outras;
+7. Teste
+8. Se for eficiente,sua Intent está pronta!
+
 ## Referências:
 [How intent classification works in NLU](https://mrbot.ai/blog/natural-language-processing/understanding-intent-classification/)
 
