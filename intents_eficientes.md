@@ -1,0 +1,31 @@
+# Como Criar Intents mais Eficientes para o Rasa em PT-BR
+
+Este estudo surgiu da necessidade de melhorias encontradas na Taís no teste beta. A classificação de Intents muitas vezes ocorria de forma errada devido ao modelo antigo de Intents. Deste modo, desenvolvemos uma teoria baseada no fato de que o Rasa se baseia somente na estrutura sintática das frases, não conseguindo assim decodificar a semântica das palavras, assim como dito em vários estudos sobre Machine Learning: o bot sabe ler, mas não sabe nada sobre o significado das palavras. Pensando nisso, este novo modelo de Intents será construído de uma forma balanceada, cada Intent terá 20 exemplos, sendo 10 de perguntas (como o usuário poderia perguntar sobre aquele tema) e 10 palavras-chaves sobre o tema. Estas palavras chaves servirão de guia semântico, ou seja, elas irão possibilitar que o Bot faça uma relação entre as perguntas e o contexto em que elas se encontram. Além disso, foi pensando em um modelo que seja limpo: **frases curtas, sem acento, sem letras maiúsculas, sem erros ortográficos, sem sinais de pontuação.**
+
+Deve-se evitar também o uso excessivo de pronomes ou formas repetidas de se perguntar. Na nossa linguagem, desenvolvemos comumente palavras, colocações, construções de frases, ou formas de se expressar que andam juntas, ou se repetem com frequência. Este tipo de comportamento linguístico bagunça as Intents, pois estas frases que são escritas vão ser convertidas em Algoritmos. Sendo assim, uma das situações percebidas era que quando se utilizava “Como faço” repetidas vezes em uma Intent, quando em outro contexto o usuário escrevia “Como faço” era classificado automaticamente neste Intent mesmo que ela não fizesse parte do assunto pronunciado pelo usuário.
+
+Uma maneira de solucionar isto, é evitar o uso repetido de pronomes ou de formas de perguntas, como “gostaria de saber”, “quero falar sobre”, “quero perguntar sobre”, “como”, “quanto”, “quais”, “um projeto”, “na lei”. Tudo que possa bagunçar as Intents deve ser evitado, existem casos que não se pode se livrar totalmente da construção com o uso de pronomes, nestes casos deve-se ficar atento e balancear as Intents que possuam essa particularidade. Como por exemplo, em “Quantidade de Projetos”, pois o uso do pronome “Quantos” é obrigatório na construção da frase: “Quantos projetos foram aprovados?”. Não faria sentido escrever em um exemplo de pergunta apenas “projetos foram aprovados?”, pois desvirtuaria o sentido da pergunta.
+
+Exemplo de Intent:
+
+**intent:curiosidades_lei_rouanet_denuncia**
+* quero denunciar um projeto
+* quero registrar uma denuncia
+* como faço uma denuncia
+* como funciona a denuncia
+* qual o processo de denuncia
+* uso do dinheiro de forma ilegal
+* tenho um projeto para denuncia
+* identifiquei uma irregularidade
+* tem algo errado no projeto
+* gostaria de saber como denunciar
+* denuncia via ouvidoria
+* denunciar fraude
+* denunciar dirigente
+* denunciar projeto
+* dinheiro ilegal
+* dinheiro indevido
+* processo de denuncia
+* mecanismo de denuncia
+* registrar denuncia
+* projeto ilegal
