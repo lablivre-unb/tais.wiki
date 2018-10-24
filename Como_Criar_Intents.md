@@ -29,3 +29,12 @@ Exemplo de Intent:
 * mecanismo de denuncia
 * registrar denuncia
 * projeto ilegal
+
+## Referências:
+[How intent classification works in NLU](https://mrbot.ai/blog/natural-language-processing/understanding-intent-classification/)
+
+[Know your Intent: State of the Art results in Intent Classification](https://chatbotslife.com/know-your-intent-sota-results-in-intent-classification-8e1ca47f364c)
+
+[NLP Behind Chatbots — Demystifying RasaNLU ](https://hackernoon.com/deploying-a-chatbot-nlp-model-demystifying-rasanlu-2-server-7704afc74d1f)
+
+[Supervised Word Vectors from Scratch in Rasa NLU](https://medium.com/rasa-blog/supervised-word-vectors-from-scratch-in-rasa-nlu-6daf794efcd8)
