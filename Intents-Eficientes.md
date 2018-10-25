@@ -37,7 +37,7 @@ Exemplo de Intent:
 4. Balanceie uma pergunta com uma palavra chave;
 5. Faça este mesmo procedimento para os próximos exemplos;
 6. Análise como esta Intent afeta as outras;
-7. Teste
+7. Teste;
 8. Se for eficiente,sua Intent está pronta!
 
 
