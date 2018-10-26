@@ -41,7 +41,7 @@ Exemplo de Intent:
 8. Se for eficiente,sua Intent está pronta!
 
 
-## Como as intents são identificadas no RasaNLU
+## Recalibrando os parâmetros no RasaNLU
 
 
 ## Referências:
