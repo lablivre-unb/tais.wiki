@@ -5,9 +5,11 @@
 # Leitura Sugerida
 
 ## Basico ML
+* Curso bem interessante de tensor flow/Machine Learning [https://developers.google.com/machine-learning/crash-course/](https://developers.google.com/machine-learning/crash-course/) - Vale a pena ler sobre classificação de textos que é a base do RasaNLU([https://developers.google.com/machine-learning/guides/text-classification/step-2-5#figure-5](https://developers.google.com/machine-learning/guides/text-classification/step-2-5#figure-5))
+
 [https://playground.tensorflow.org](https://playground.tensorflow.org)
 
-[https://developers.google.com/machine-learning/crash-course/](https://developers.google.com/machine-learning/crash-course/)
+
 
 [https://projector.tensorflow.org](https://projector.tensorflow.org)
 
