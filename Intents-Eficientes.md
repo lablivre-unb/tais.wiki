@@ -59,7 +59,7 @@ O pipeline usado pela Tais é:
 
 O pipeline tensorflow_embedding possui dois principais hiperparâmetros:
 * **TRAINING_EPOCHS** - quantidades de epocas para o treinamento - o valor default são 300 épocas (não são apresentados o __loss__ e __accurancy__ do treinamento, logo é mais complicado calibrar esse valor). No momento. não estamos alterando esse valor.
-* **nlu_threshold**: é a confiança dada após o treinamento, para uma dada intent (arquivo:__train.py__). Ela é usada no FallbackPolicy como threshold. Ou seja, se a confiança de uma intent < **nlu_threshold**, essa intent não é classificada no tracker e, entra no fallback. O idea, é que, para cada inserção de intents, não seja necessário recalibrar **nlu_threshold**. 
+* **nlu_threshold** (FallbackPolicy(), em __train.py__): é a confiança dada após o treinamento, para uma dada intent (arquivo:__train.py__). Ela é usada no FallbackPolicy como threshold. Ou seja, se a confiança de uma intent < **nlu_threshold**, essa intent não é classificada no tracker e, entra no fallback. O idea, é que, para cada inserção de intents, não seja necessário recalibrar **nlu_threshold**. 
 
 ## Referências:
 [How intent classification works in NLU](https://mrbot.ai/blog/natural-language-processing/understanding-intent-classification/)
