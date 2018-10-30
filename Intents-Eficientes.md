@@ -43,6 +43,22 @@ Exemplo de Intent:
 
 ## Recalibrando os parâmetros no RasaNLU
 
+O treinamento das intents e a classificaçao das intents são realizadas no RASA-NLU. 
+O pipeline usado pela Tais é:
+
+.. code-block:: yaml
+
+    language: "pt"
+
+    pipeline:
+    - name: "tokenizer_whitespace"
+    - name: "ner_crf"
+    - name: "ner_synonyms"
+    - name: "intent_featurizer_count_vectors"
+    - name: "intent_classifier_tensorflow_embedding"
+
+O pipeline tensorflow_embedding possui dois principais hiperparâmetros:
+
 
 ## Referências:
 [How intent classification works in NLU](https://mrbot.ai/blog/natural-language-processing/understanding-intent-classification/)
