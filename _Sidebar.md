@@ -32,6 +32,8 @@
 
 - [[Estudo sobre ferramentas de bots|Estudo-sobre-ferramentas-de-bots]]
 - [[Estudo sobre melhores práticas de bots|Estudo-sobre-melhores-práticas-de-bots]]
+- [[Estudo sobre Rasa ML|Estudo-sobre-pipeline-ML-Rasa]]
+
 
 ### Entregas para o MinC
 
