@@ -11,6 +11,8 @@
   - [[Instalação do Livechat|Instalação-do-Livechat-de-Produção]]
   - [[Processo de Monitoramento do Beta|Processo-de-Monitoramento-do-Beta]]
   - [[Processo de Manutenção da Tais|Manutenção-Tais]]
+  - [[Pipeline de análise manual|Pipeline-de-Análise-Manual]]
+  - [[Plano de comunicação com beta testers|Plano-de-comunicação-com-beta-testers]]
 
 ### Conteúdo da Taís
  - [[Conteúdo atual|Mensagens-da-Taís]]
@@ -22,7 +24,7 @@
 
 ### Apresentações
 
-- [[Roteiro da primeira apresentação da Rouana ao MinC | Roteiro-primeira-apresentação-da-Rouana-ao-MinC]]
+- [[Roteiro da primeira apresentação da Rouana ao MinC|Roteiro-primeira-apresentação-da-Rouana-ao-MinC]]
 
 ### Documentos
 
@@ -32,8 +34,13 @@
 
 - [[Estudo sobre ferramentas de bots|Estudo-sobre-ferramentas-de-bots]]
 - [[Estudo sobre melhores práticas de bots|Estudo-sobre-melhores-práticas-de-bots]]
-- [[Estudo sobre Rasa ML|Estudo-sobre-pipeline-ML-Rasa]]
+- [[Estudo sobre pipeline do RASA|Estudo-sobre-pipeline-ML-Rasa]]
+- [[Estudo sobre intents eficientes|Intents-Eficientes]]
+- [[Estudo sobre refinamento da Taís|Tais-Refinamento-v2.0]]
 
+### Manutenção/Desenvolvimento
+
+- [[Habilitar manutenção em beta |Manutenção-Tais]]
 
 ### Entregas para o MinC
 

@@ -1,4 +1,3 @@
-(Insira seus comentários aqui)
 -----
 
 Alguns tópicos discutidos durante o Stand Up que ocorreu ao final do Workshop:
