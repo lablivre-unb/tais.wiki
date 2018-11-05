@@ -10,10 +10,6 @@ Objetivo do RasaNLU - aplicar algoritmos de linguagem natural para extrair a int
 * Hiperparâmetros
 
 
-
-* Como fazer boas intents 
-
-
 ## Rasa Core
 
 Objetivo: gestão do diálogo entre o usuário e o bot. A principal funcionalidade é o policy, que recebe a __intent__ do usuário, atualiza o __tracker()__ e prevê a melhor ação do bot (__utter__, __action__, __listening__)
@@ -28,6 +24,9 @@ Objetivo: gestão do diálogo entre o usuário e o bot. A principal funcionalida
 
 * Hiperparâmetros
 
+# Boas práticas para criação de __intents__
+
+# Boas práticas para criação de __stories__
 
 # Leitura Sugerida
 
