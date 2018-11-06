@@ -160,6 +160,14 @@ Mas os valores destinados à remuneração somente poderão ser pagos proporcion
 
 ---
 
+**Título**: processo periodo
+
+**Pergunta**: Qual o período para submissão de proposta? 
+
+**Resposta**: As propostas devem ser apresentadas todos os anos entre 1º de fevereiro a 30 de novembro com 90 dias de antecedência do evento para garantir a aprovação e captação de recursos. Fique de olho no prazo, não perca essa oportunidade!
+
+---
+
 ### Mensagens:
 
 **Título**: curiosidades indicacao
