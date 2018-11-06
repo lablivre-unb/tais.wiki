@@ -144,6 +144,21 @@ Lei 8313/91: http://www.planalto.gov.br/ccivil_03/leis/l8313cons.htm
 
 Lei 9.874/99: http://www.planalto.gov.br/ccivil_03/leis/l9874.htm
 
+---
+
+**Título**: curiosidades captação recursos
+
+**Pergunta**: O próprio proponente do projeto pode captar os recursos para a sua execução ?
+
+**Resposta**:  O próprio proponente ou alguém contratado pode captar os recursos para a execução do projeto, além disso, ele pode ser remunerado até o limite de 10% do valor do Custo do Projeto, sendo o teto do valor da remuneração de R$ 150 mil.
+
+Ah, e este percentual pode ser expandido quando o projeto é realizado fora do eixo Rio-São Paulo:
+15% do valor total do custo do projeto nas Regiões Norte, Nordeste e Centro-Oeste;
+12,5% na Região Sul e nos estados de Minas Gerais e Espírito Santo.
+
+Mas os valores destinados à remuneração somente poderão ser pagos proporcionalmente às parcelas já captadas!
+
+---
 
 ### Mensagens:
 
