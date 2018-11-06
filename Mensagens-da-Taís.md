@@ -146,7 +146,7 @@ Lei 9.874/99: http://www.planalto.gov.br/ccivil_03/leis/l9874.htm
 
 ---
 
-**Título**: curiosidades captação recursos
+**Título**: curiosidades captacao de recursos
 
 **Pergunta**: O próprio proponente do projeto pode captar os recursos para a sua execução ?
 
