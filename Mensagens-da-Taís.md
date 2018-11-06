@@ -200,11 +200,7 @@ Você quer falar sobre isso? (Sim ou Não)
 
 **Mensagem**: Maravilha! É bom saber que você quer entender mais sobre propostas e projetos
 ---
-**Título**: Processo Período
 
-**Mensagem**: 
-As propostas devem ser apresentadas todos os anos entre 1º de fevereiro a 30 de novembro com 90 dias de antecedência do evento para garantir a aprovação e captação de recursos. Fique de olho no prazo, não perca essa oportunidade!
----
 # Geral
 
 ### Mensagens
