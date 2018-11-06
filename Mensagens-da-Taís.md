@@ -453,3 +453,10 @@ Neste momento, eu recomendo que vocẽ entre em contato com as equipes da SEFIC:
 http://rouanet.cultura.gov.br/fale-conosco/
 
 ---
+
+**O próprio proponente do projeto pode captar os recursos para a sua execução?**
+Sim. O profissional que captar os recursos para o projeto – seja ele o próprio proponente ou alguém contratado exclusivamente com este objetivo – poderá ser remunerado até o limite de 10% do valor do Custo do Projeto, sendo o teto do valor da remuneração de R$ 150 mil.
+Este percentual pode ser expandido quando o projeto é realizado fora do eixo Rio-São Paulo, nas seguintes regiões do País:
+15% do valor total do custo do projeto para projetos executados nas Regiões Norte, Nordeste e Centro-Oeste;
+12,5% para os projetos realizados na Região Sul e nos estados de Minas Gerais e Espírito Santo.
+Os valores destinados à remuneração para captação de recursos somente poderão ser pagos proporcionalmente às parcelas já captadas.
