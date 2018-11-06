@@ -88,13 +88,23 @@ No caso de pessoa jurídica, a comprovação é realizada por meio do código de
 
 ---
 
-**Título**: curiosidades elegibilidade de empresa para beneficios
+**Título**: curiosidades lei rouanet experiencia
 
-**Pergunta**: Qualquer empresa pode se beneficiar de incentivos fiscais, apoiando projetos culturais?
+**Pergunta**: É preciso comprovar experiência na área para apresentar uma proposta ao MinC?
 
-**Resposta**: Somente as Pessoas Jurídicas tributadas com base no Lucro Real podem descontar as doações ou patrocínios do imposto de renda observando sempre o limite máximo de 4% do imposto devido 
+**Resposta**: A comprovação de experiência não é necessária para a admissão do primeiro projeto de realizadores culturais recém-inseridos no mercado. Com esta regra, o MinC busca apoiar novos empreendedores com bons projetos para que se consolidem. Apoiar o jovem empreendedor gera maiores possibilidades de atuação no campo da inovação.
+No caso de proponentes experientes, a experiência em atividades culturais deve ser comprovada no ato de inscrição da proposta.
+No caso de pessoa jurídica, a comprovação é realizada por meio do código de Classificação Nacional de Atividades Econômicas (CNAE), referente à área cultural nos registros do CNPJ da instituição.
 
-Se você quiser saber mais sobre quais Pessoas Jurídicas devem fazer a apuração do lucro real confira o artigo 246, do Decreto 3.000 de 26 de março de 1999 que “Regulamenta a tributação, fiscalização, arrecadação e administração do Imposto sobre a Renda e Proventos de Qualquer Natureza”
+---
+
+**Título**: curiosidades remuneração do proponente
+
+**Pergunta**: O proponente (autor do projeto) é remunerado? Há limite para remuneração do proponente?
+
+**Resposta**: O proponente poderá ser remunerado com recursos decorrentes de renúncia fiscal, desde que preste serviço ao projeto, conforme previsto no orçamento apresentado. O valor desta remuneração, ainda que por diversos serviços, não pode ultrapassar 50% do custo do projeto.
+O percentual de 50% inclui remuneração por serviços realizados por cônjuge, companheiro, parentes em linha reta ou colateral até o segundo grau, parentes com vínculo de afinidade com o proponente e em benefício de empresa coligada ou que tenha sócio em comum.
+O limite pode ser ultrapassado quando a remuneração é feita a grupos artísticos familiares que atuem na execução do projeto ou quando se tratar de pagamento a um mesmo fornecedor em projetos de execução de obras e restauros.
 
 ---
 
