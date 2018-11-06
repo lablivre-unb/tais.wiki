@@ -78,6 +78,16 @@ Sua denúncia pode ser feita no site do ministério público no link: http://apl
 
 ---
 
+**Título**: curiosidades lei rouanet experiencia
+
+**Pergunta**: É preciso comprovar experiência na área para apresentar uma proposta ao MinC?
+
+**Resposta**: A comprovação de experiência não é necessária para a admissão do primeiro projeto de realizadores culturais recém-inseridos no mercado. Com esta regra, o MinC busca apoiar novos empreendedores com bons projetos para que se consolidem. Apoiar o jovem empreendedor gera maiores possibilidades de atuação no campo da inovação.
+No caso de proponentes experientes, a experiência em atividades culturais deve ser comprovada no ato de inscrição da proposta.
+No caso de pessoa jurídica, a comprovação é realizada por meio do código de Classificação Nacional de Atividades Econômicas (CNAE), referente à área cultural nos registros do CNPJ da instituição.
+
+---
+
 **Título**: curiosidades elegibilidade de empresa para beneficios
 
 **Pergunta**: Qualquer empresa pode se beneficiar de incentivos fiscais, apoiando projetos culturais?
