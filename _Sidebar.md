@@ -8,7 +8,6 @@
 - [[1.0.0 (hubot-natural)|Rouana-Homologação-v1.0]]
 - [[2.0.0 (rasa)|Tais-Homologação-v2.0]]
   - [[Processo de Beta|Plano-de-comunicação-com-beta-testers]]
-  - [[Instalação do Livechat|Instalação-do-Livechat-de-Produção]]
   - [[Processo de Monitoramento do Beta|Processo-de-Monitoramento-do-Beta]]
   - [[Processo de Manutenção da Tais|Manutenção-Tais]]
   - [[Pipeline de análise manual|Pipeline-de-Análise-Manual]]
