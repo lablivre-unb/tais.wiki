@@ -178,6 +178,20 @@ Mas os valores destinados à remuneração somente poderão ser pagos proporcion
 
 ---
 
+**Título**: comercializacao de ingressos
+
+**Pergunta**: Os produtos culturais/ingressos podem ser comercializados? Há um limite de preço a ser executado por produto realizado com apoio de incentivo fiscal?
+
+**Resposta**: Do total de ingressos de um projeto cultural, a Lei Rouanet estabelece que a venda deve ser feita da seguinte forma:
+50% dos ingressos devem ser comercializados a uma média de preço de R$225,00;
+Minimo de 10% deve ser vendido gratuitamente, com caráter social, educativo ou formação artística;
+Até 10% deve ser disponibilizado gratuitamente pelos patrocinadores;
+Até 10% deve ser distribuído gratuitamente pelo proponente de forma a divulgar o projeto;
+Minimo de 20% dos ingressos deve ser comercializado em valores que não ultrapassem R$75,00.                             
+
+
+---
+
 ### Mensagens:
 
 **Título**: curiosidades indicacao
