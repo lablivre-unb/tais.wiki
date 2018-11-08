@@ -10,18 +10,18 @@ Segue todas as mensagens que a Taís é capaz de enviar. As mensagens estão cla
 # Curiosidades
 
 ### Mensagens
-**Título: ** Definir perfil
+**Título:** Definir perfil
 
-**Mensagem: ** 
+**Mensagem:** 
 
 ```
 Você quer tirar dúvidas sobre a Lei Rouanet ou sobre propostas e projetos?
 ```
 
 ---
-**Título: ** Default
+**Título:** Default
 
-**Mensagem: ** 
+**Mensagem:** 
 
 ```
 Desculpe, não consegui te entender.
@@ -30,18 +30,18 @@ Desculpe, não consegui te entender.
 ```
 
 ---
-**Título: ** Restart
+**Título:** Restart
 
-**Mensagem: ** 
+**Mensagem:** 
 
 ```
 =D
 ```
 
 ---
-**Título: ** Cumprimentar
+**Título:** Cumprimentar
 
-**Mensagem: ** 
+**Mensagem:** 
 
 ```
 Olá, meu  nome é Taís, sou assistente virtual do MinC.
@@ -55,9 +55,9 @@ Olá, meu  nome é Taís, sou assistente virtual do MinC.
 ```
 
 ---
-**Título: ** Despedir
+**Título:** Despedir
 
-**Mensagem: ** 
+**Mensagem:** 
 
 ```
 Foi um prazer te ajudar!
@@ -71,9 +71,9 @@ Foi um prazer te ajudar!
 ```
 
 ---
-**Título: ** Fase de testes
+**Título:** Fase de testes
 
-**Mensagem: ** 
+**Mensagem:** 
 
 ```
 Ainda não consigo falar sobre outros assuntos.
@@ -81,9 +81,9 @@ Ainda não consigo falar sobre outros assuntos.
 ```
 
 ---
-**Título: ** Explicar definicao perfil
+**Título:** Explicar definicao perfil
 
-**Mensagem: ** 
+**Mensagem:** 
 
 ```
 Se você quiser saber mais sobre a lei Rounet, nós podemos descobrir juntos sobre como ela foi criada,
@@ -94,45 +94,45 @@ Se você quiser saber mais sobre a lei Rounet, nós podemos descobrir juntos sob
 ```
 
 ---
-**Título: ** Nova proposta
+**Título:** Nova proposta
 
-**Mensagem: ** 
+**Mensagem:** 
 
 ```
 Você já começou a trabalhar em uma nova proposta de projeto? (Sim ou Não)
 ```
 
 ---
-**Título: ** Duvida execucao
+**Título:** Duvida execucao
 
-**Mensagem: ** 
+**Mensagem:** 
 
 ```
 Você tem dúvida em relação à captação de verba e execução do projeto? (Sim ou Não)
 ```
 
 ---
-**Título: ** Conhece processo
+**Título:** Conhece processo
 
-**Mensagem: ** 
+**Mensagem:** 
 
 ```
 Você sabe como funciona o andamento de um projeto de incentivo a cultura? (Sim ou Não)
 ```
 
 ---
-**Título: ** Cadastro salic
+**Título:** Cadastro salic
 
-**Mensagem: ** 
+**Mensagem:** 
 
 ```
 Você já tem cadastro no SALIC? (Sim ou Não)
 ```
 
 ---
-**Título: ** Aviso
+**Título:** Aviso
 
-**Mensagem: ** 
+**Mensagem:** 
 
 ```
 Para eu ser mais eficiente na solução da sua dúvida vou fazer algumas perguntas.
@@ -140,9 +140,9 @@ Para eu ser mais eficiente na solução da sua dúvida vou fazer algumas pergunt
 ```
 
 ---
-**Título: ** Introduzir execucao
+**Título:** Introduzir execucao
 
-**Mensagem: ** 
+**Mensagem:** 
 
 ```
 Eu ainda não aprendi a falar sobre um projeto que está em Execução ou em Prestação de Contas.
@@ -153,9 +153,9 @@ Eu ainda não aprendi a falar sobre um projeto que está em Execução ou em Pre
 ```
 
 ---
-**Título: ** Submissao de projetos
+**Título:** Submissao de projetos
 
-**Mensagem: ** 
+**Mensagem:** 
 
 ```
 Tudo bem. Aqui vai um resumo do processo: A pessoa responsável, chamada de proponente,
@@ -169,9 +169,9 @@ Tudo bem. Aqui vai um resumo do processo: A pessoa responsável, chamada de prop
 ```
 
 ---
-**Título: ** Processo periodo
+**Título:** Processo periodo
 
-**Mensagem: ** 
+**Mensagem:** 
 
 ```
 As propostas devem ser apresentadas todos os anos entre 1º de fevereiro a 30 de novembro
@@ -180,18 +180,18 @@ As propostas devem ser apresentadas todos os anos entre 1º de fevereiro a 30 de
 ```
 
 ---
-**Título: ** Ja eh proponente
+**Título:** Ja eh proponente
 
-**Mensagem: ** 
+**Mensagem:** 
 
 ```
 Você já tem um proponente cadastrado? (Sim ou Não)
 ```
 
 ---
-**Título: ** Cadastro salic video
+**Título:** Cadastro salic video
 
-**Mensagem: ** 
+**Mensagem:** 
 
 ```
 O Salic é o Sistema de Apoio às Leis de Incentivo à Cultura,
@@ -202,9 +202,9 @@ O Salic é o Sistema de Apoio às Leis de Incentivo à Cultura,
 ```
 
 ---
-**Título: ** Explicar cadastro salic
+**Título:** Explicar cadastro salic
 
-**Mensagem: ** 
+**Mensagem:** 
 
 ```
 A primeira coisa que você deve fazer é acessar o SALIC no site http://salic.cultura.gov.br
@@ -218,9 +218,9 @@ A primeira coisa que você deve fazer é acessar o SALIC no site http://salic.cu
 ```
 
 ---
-**Título: ** Cadastro salic apos video
+**Título:** Cadastro salic apos video
 
-**Mensagem: ** 
+**Mensagem:** 
 
 ```
 Espero que o vídeo tenha ajudado.
@@ -228,9 +228,9 @@ Espero que o vídeo tenha ajudado.
 ```
 
 ---
-**Título: ** Inscricao proponente
+**Título:** Inscricao proponente
 
-**Mensagem: ** 
+**Mensagem:** 
 
 ```
 Para inscrever um proponente, ou se tornar um proponente, você deve:
@@ -242,18 +242,18 @@ Para inscrever um proponente, ou se tornar um proponente, você deve:
 ```
 
 ---
-**Título: ** Mais alguma pergunta
+**Título:** Mais alguma pergunta
 
-**Mensagem: ** 
+**Mensagem:** 
 
 ```
 Você possui mais alguma dúvida? (Sim ou Não)
 ```
 
 ---
-**Título: ** Nao aprendi contexto
+**Título:** Nao aprendi contexto
 
-**Mensagem: ** 
+**Mensagem:** 
 
 ```
 Então, sei que agora, você gostaria de tirar dúvidas mais específicas do seu projeto.
@@ -261,18 +261,18 @@ Então, sei que agora, você gostaria de tirar dúvidas mais específicas do seu
 ```
 
 ---
-**Título: ** Proponente cadastrado
+**Título:** Proponente cadastrado
 
-**Mensagem: ** 
+**Mensagem:** 
 
 ```
 Okay! Agora que você tem um proponente cadastrado, é só preencher sua proposta!
 ```
 
 ---
-**Título: ** Curiosidades indicacao
+**Título:** Curiosidades indicacao
 
-**Mensagem: ** 
+**Mensagem:** 
 
 ```
 Legal! Meu assunto favorito
@@ -282,18 +282,18 @@ Legal! Meu assunto favorito
 ```
 
 ---
-**Título: ** Curiosidades mais
+**Título:** Curiosidades mais
 
-**Mensagem: ** 
+**Mensagem:** 
 
 ```
 Gostaria de saber mais sobre outras curiosidades? (Sim ou Não)
 ```
 
 ---
-**Título: ** Curiosidades mais sim
+**Título:** Curiosidades mais sim
 
-**Mensagem: ** 
+**Mensagem:** 
 
 ```
 Que bom!
@@ -301,9 +301,9 @@ Que bom!
 ```
 
 ---
-**Título: ** Curiosidades mais nao
+**Título:** Curiosidades mais nao
 
-**Mensagem: ** 
+**Mensagem:** 
 
 ```
 Ok, podemos conversar sobre projetos e propostas
@@ -311,18 +311,18 @@ Ok, podemos conversar sobre projetos e propostas
 ```
 
 ---
-**Título: ** Curiosidades falar sobre projetos
+**Título:** Curiosidades falar sobre projetos
 
-**Mensagem: ** 
+**Mensagem:** 
 
 ```
 Maravilha! É bom saber que você quer entender mais sobre propostas e projetos
 ```
 
 ---
-**Título: ** Curiosidades quantidade projetos
+**Título:** Curiosidades quantidade projetos
 
-**Mensagem: ** 
+**Mensagem:** 
 
 ```
 Até o momento foram enviadas mais de 240.000 propostas, das quais mais de 89.000 foram aprovadas, se tornando projetos.
@@ -331,9 +331,9 @@ Até o momento foram enviadas mais de 240.000 propostas, das quais mais de 89.00
 ```
 
 ---
-**Título: ** Curiosidades beneficios incentivo projetos culturais
+**Título:** Curiosidades beneficios incentivo projetos culturais
 
-**Mensagem: ** 
+**Mensagem:** 
 
 ```
 O principal benefício de incentivar projetos culturais é dar a chance para sociedade
@@ -345,9 +345,9 @@ O principal benefício de incentivar projetos culturais é dar a chance para soc
 ```
 
 ---
-**Título: ** Curiosidades lei rouanet elegibilidade
+**Título:** Curiosidades lei rouanet elegibilidade
 
-**Mensagem: ** 
+**Mensagem:** 
 
 ```
 Todo projeto cultural, de qualquer artista, produtor e agente cultural brasileiro, pode se beneficiar
@@ -362,9 +362,9 @@ Todo projeto cultural, de qualquer artista, produtor e agente cultural brasileir
 ```
 
 ---
-**Título: ** Curiosidades lei rouanet arrecadamento
+**Título:** Curiosidades lei rouanet arrecadamento
 
-**Mensagem: ** 
+**Mensagem:** 
 
 ```
 O mecanismo de incentivos fiscais da Lei Rouanet é uma forma de estimular o apoio da iniciativa privada ao setor cultural.
@@ -375,18 +375,18 @@ O mecanismo de incentivos fiscais da Lei Rouanet é uma forma de estimular o apo
 ```
 
 ---
-**Título: ** Curiosidades lei rouanet denuncia
+**Título:** Curiosidades lei rouanet denuncia
 
-**Mensagem: ** 
+**Mensagem:** 
 
 ```
 Para entender como fazer uma denúncia, entre em contato com as áreas do MinC: http://rouanet.cultura.gov.br/fale-conosco/ .
 ```
 
 ---
-**Título: ** Curiosidades elegibilidade de empresa para beneficios
+**Título:** Curiosidades elegibilidade de empresa para beneficios
 
-**Mensagem: ** 
+**Mensagem:** 
 
 ```
 Somente as Pessoas Jurídicas tributadas com base no Lucro Real podem descontar as doações ou patrocínios do imposto de renda observando
@@ -396,9 +396,9 @@ Somente as Pessoas Jurídicas tributadas com base no Lucro Real podem descontar 
 ```
 
 ---
-**Título: ** Curiosidades receber incetivo de parentes
+**Título:** Curiosidades receber incetivo de parentes
 
-**Mensagem: ** 
+**Mensagem:** 
 
 ```
 Olha, alguns familiares não podem incentivar projetos:
@@ -409,9 +409,9 @@ Olha, alguns familiares não podem incentivar projetos:
 ```
 
 ---
-**Título: ** Curiosidades deducao imposto de renda incentivador
+**Título:** Curiosidades deducao imposto de renda incentivador
 
-**Mensagem: ** 
+**Mensagem:** 
 
 ```
 Atualmente, existem 2 situações descritas na Lei 8313/91:
@@ -434,9 +434,9 @@ Atualmente, existem 2 situações descritas na Lei 8313/91:
 ```
 
 ---
-**Título: ** Curiosidades captacao de recursos
+**Título:** Curiosidades captacao de recursos
 
-**Mensagem: ** 
+**Mensagem:** 
 
 ```
 O próprio proponente ou alguém contratado pode captar os recursos para a execução do projeto,
@@ -450,9 +450,9 @@ O próprio proponente ou alguém contratado pode captar os recursos para a execu
 ```
 
 ---
-**Título: ** Curiosidades valor maximo projeto
+**Título:** Curiosidades valor maximo projeto
 
-**Mensagem: ** 
+**Mensagem:** 
 
 ```
 Isto depende do seu perfil de proponente.
@@ -463,9 +463,9 @@ Isto depende do seu perfil de proponente.
 ```
 
 ---
-**Título: ** Curiosidades valor maximo pessoa fisica
+**Título:** Curiosidades valor maximo pessoa fisica
 
-**Mensagem: ** 
+**Mensagem:** 
 
 ```
 Para a Pessoa Física e para o Empresário Individual com enquadramento em Microempresário Individual (MEI), o valor máximo é de R$ 1,5 milhão para até quatro projetos por ano.
@@ -475,9 +475,9 @@ Para a Pessoa Física e para o Empresário Individual com enquadramento em Micro
 ```
 
 ---
-**Título: ** Curiosidades valor maximo pessoa juridica
+**Título:** Curiosidades valor maximo pessoa juridica
 
-**Mensagem: ** 
+**Mensagem:** 
 
 ```
 Então, em relação aos demais enquadramentos de Empresário Individual, o valor máximo é de R$ 7,5 milhões para até oito projetos por ano;
@@ -488,9 +488,9 @@ Então, em relação aos demais enquadramentos de Empresário Individual, o valo
 ```
 
 ---
-**Título: ** Curiosidades valor maximo regiao
+**Título:** Curiosidades valor maximo regiao
 
-**Mensagem: ** 
+**Mensagem:** 
 
 ```
 Se o seu projeto for aplicado na Região Sul, ou no Espírito Santo ou Minas Gerais, pode ter um aumento de até 25%.Nas Regiões Norte, Nordeste ou Centro-Oeste, o aumento pode ser de até 50%.
@@ -503,18 +503,18 @@ Se o seu projeto for aplicado na Região Sul, ou no Espírito Santo ou Minas Ger
 ```
 
 ---
-**Título: ** Curiosidades valor maximo outro perfil
+**Título:** Curiosidades valor maximo outro perfil
 
-**Mensagem: ** 
+**Mensagem:** 
 
 ```
 Você gostaria de saber a respeito dos limites para outro perfil?
 ```
 
 ---
-**Título: ** Curiosidades remuneracao proponente
+**Título:** Curiosidades remuneracao proponente
 
-**Mensagem: ** 
+**Mensagem:** 
 
 ```
 O proponente poderá ser remunerado com recursos decorrentes de renúncia fiscal, desde que preste serviço ao projeto, conforme previsto no orçamento apresentado.
@@ -525,9 +525,9 @@ O proponente poderá ser remunerado com recursos decorrentes de renúncia fiscal
 ```
 
 ---
-**Título: ** Curiosidades comercializacao de ingressos
+**Título:** Curiosidades comercializacao de ingressos
 
-**Mensagem: ** 
+**Mensagem:** 
 
 ```
 Do total de ingressos de um projeto cultural, a Lei Rouanet estabelece que a venda deve ser feita da seguinte forma:
@@ -539,9 +539,9 @@ Do total de ingressos de um projeto cultural, a Lei Rouanet estabelece que a ven
 ```
 
 ---
-**Título: ** Curiosidades comprovacao experiencia
+**Título:** Curiosidades comprovacao experiencia
 
-**Mensagem: ** 
+**Mensagem:** 
 
 ```
 A comprovação de experiência não é necessária para a admissão do primeiro projeto de realizadores culturais recém-inseridos no mercado.
