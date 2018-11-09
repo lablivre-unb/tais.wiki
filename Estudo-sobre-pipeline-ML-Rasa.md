@@ -29,9 +29,11 @@ Objetivo: gestão do diálogo entre o usuário e o bot. A principal funcionalida
 - __BATCH_SIZE__
 - __VALIDATION_SPLIT__
 - __TRAINING_EPOCHS__
-- loss
-- acc
-- MAX_HISTORY
+- __loss__
+- __acc__
+- __val_loss__
+- __val_acc__
+- __MAX_HISTORY__
 - augmentation_factor
 
 # Boas práticas para criação de __intents__
