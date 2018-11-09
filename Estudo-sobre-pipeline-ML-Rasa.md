@@ -26,6 +26,13 @@ Objetivo: gestão do diálogo entre o usuário e o bot. A principal funcionalida
 * Policy
 
 * Hiperparâmetros
+- __BATCH_SIZE__
+- __VALIDATION_SPLIT__
+- __TRAINING_EPOCHS__
+- loss
+- acc
+- MAX_HISTORY
+- augmentation_factor
 
 # Boas práticas para criação de __intents__
 
