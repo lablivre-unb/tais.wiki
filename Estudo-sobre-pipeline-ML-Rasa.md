@@ -1,3 +1,6 @@
+In traditional programming, the focus is on code. In machine learning projects, the focus shifts to representation. That is, one way developers hone a model is by adding and improving its features.
+
+
 # Rasa NLU
 Objetivo do RasaNLU - aplicar algoritmos de linguagem natural para extrair a intenção do usuários (__intent__) a partir do texto inserido por este.
 
