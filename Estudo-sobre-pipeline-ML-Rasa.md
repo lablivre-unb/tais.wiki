@@ -51,12 +51,13 @@ Observando essas peculiaridades, criamos um modelo de estrutura de diálogo que 
 
 LeiRouanet 2
 
-cumprimentar
-utter_cumprimentar
-utter_menu
-lei_rouanet_o_que_eh{"lei_rouanet":"lei rouanet"}
-utter_lei_rouanet_o_que_eh
-utter_manter_conversa
+* cumprimentar
+- utter_cumprimentar
+- utter_menu
+* lei_rouanet_o_que_eh{"lei_rouanet":"lei rouanet"}
+- utter_lei_rouanet_o_que_eh
+- utter_manter_conversa
+
 Seguindo este modelo, podemos perceber que após o cumprimento, apresenta-se um Menu sobre quais assuntos o usuário pode saber sobre a Lei Rouanet, logo em seguida o usuário submete sua pergunta, e ao final damos continuidade com a “utter_manter_conversa”. Este modelo de diálogo permite uma maior interação entre a Assistente Virtual e o Usuário e visa a construção de uma conversa real que não seja forçada ou enquadrada que não possa ser continuada sem a progressão de um fluxo predeterminado. Uma estratégia para se manter uma conversa fluida de acordo com a WIKIHOW segue os seguintes passos que coincidem com o nosso modelo de diálogo: Mencione assuntos pelos quais a pessoa tenha interesse (Menus), incentive-o a continuar falando/faça perguntas abertas (utter_manter_conversa), ouça com atenção (manter a polidez e a interação).
 
 # Leitura Sugerida
