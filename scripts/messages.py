@@ -32,7 +32,7 @@ def get_domain_data(path=None):
                     if 'utter_' in lines[i]:
                         utter=lines[i].split('utter_')[1].split(':')[0]
                         i+=1
-                        if 'text:' in lines[i]:
+                        if i < len(lines) and 'text:' in lines[i]:
                             i+=1
                         tmp=''
                         while(i< len(lines) and 'utter_' not in lines[i]):
