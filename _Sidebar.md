@@ -12,6 +12,7 @@
   - [[Processo de Manutenção da Tais|Manutenção-Tais]]
   - [[Pipeline de análise manual|Pipeline-de-Análise-Manual]]
   - [[Plano de comunicação com beta testers|Plano-de-comunicação-com-beta-testers]]
+  - [[Processo de atualização de conteúdo|atualizacao_conteudo]]
 
 ### Conteúdo da Taís
  - [[Conteúdo atual|Mensagens-da-Taís]]
