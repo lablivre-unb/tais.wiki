@@ -51,9 +51,7 @@ def insert_messages(new_file=None, domain_data=None):
         new_file.append('\n')
         new_file.append('Segue todas as mensagens que a Taís é capaz de enviar. As mensagens estão classificadas por tópicos.\n')
         new_file.append('\n')
-        new_file.append('# Curiosidades\n')
-        new_file.append('\n')
-        new_file.append('### Mensagens\n')
+        new_file.append('## Mensagens\n')
         for i in range(len(domain_data)):
             item = domain_data[list(domain_data.keys())[i]][0]
             key = list(domain_data.keys())[i]
