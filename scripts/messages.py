@@ -36,7 +36,7 @@ def get_domain_data(path=None):
                             i+=1
                         tmp=''
                         while(i< len(lines) and 'utter_' not in lines[i]):
-                            if 'text:' in lines[i]:
+                            if 'text:' in lines[i] or '#TODO' in lines[i]:
                                 i+=1
                             tmp += lines[i]
                             i+=1
@@ -53,11 +53,14 @@ def insert_messages(new_file=None, domain_data=None):
         new_file.append('\n')
         new_file.append('### Mensagens\n')
         for i in range(len(domain_data)):
-            new_file.append('**Título:** '+list(domain_data.keys())[i].replace('_', ' ').capitalize()+'\n')
-            new_file.append('\n')
-            new_file.append('**Mensagem:** \n')
-            new_file.append('\n```\n'+domain_data[list(domain_data.keys())[i]][0].strip()+'\n```\n')
-            new_file.append('\n---\n')
+            item = domain_data[list(domain_data.keys())[i]][0]
+            key = list(domain_data.keys())[i]
+            if item != '' and item != '\n':
+                new_file.append('**Título:** '+key.replace('_', ' ').capitalize()+'\n')
+                new_file.append('\n')
+                new_file.append('**Mensagem:** \n')
+                new_file.append('\n```\n'+item.strip()+'\n```\n')
+                new_file.append('\n---\n')
     return new_file
 
 def update_messages(path=None, tag_version=None, now=None, domain_data=None):
