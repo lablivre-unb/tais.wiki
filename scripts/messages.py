@@ -38,6 +38,8 @@ def get_domain_data(path=None):
                         while(i< len(lines) and 'utter_' not in lines[i]):
                             if 'text:' in lines[i] or '#TODO' in lines[i]:
                                 i+=1
+                            if 'utter_' in lines[i]:
+                                break
                             tmp += lines[i]
                             i+=1
                         templates.append(tmp)

@@ -5,12 +5,11 @@
 |21/09/18|2.0.1|
 |8/11/2018|2.0.10|
 |23/11/2018|2.0.11|
+|23/11/2018|2.0.11|
 
 Segue todas as mensagens que a Taís é capaz de enviar. As mensagens estão classificadas por tópicos.
 
-# Curiosidades
-
-### Mensagens
+## Mensagens
 **Título:** Default
 
 **Mensagem:** 
@@ -1460,9 +1459,15 @@ Nos casos de projetos culturais que tenham como objeto a preservação de bens c
            Analisa os projetos culturais, inclusive sob seus aspectos orçamentários, podendo para tanto solicitar informações adicionais, diligenciando o proponente, emitindo parecer conclusivo pela aprovação, total ou parcial, ou rejeição do projeto cultural.
          
            Decisão final: o ministro de Estado da Cultura, em última instância, decide quanto à aprovação ou rejeição do projeto cultural. Historicamente, por convenção, o MinC acompanha a decisão do órgão consultivo. Excepcionalmente, é possível que o ministro decida de forma diferente, fundamentando a justificativa.
+```
 
-  utter_salic_preenchimento:
-          Nesta etapa eu posso responder dúvidas sobre o preenchimento de
+---
+**Título:** Salic preenchimento
+
+**Mensagem:** 
+
+```
+Nesta etapa eu posso responder dúvidas sobre o preenchimento de
           propostas no SALIC. 
 
           Saberei responder mais sobre preenchimento nas minhas próximas versões :P
@@ -1533,9 +1538,15 @@ O dirigente do projeto deve acessar o sistema e seguir os passos:
 ```
 A agência bancária deve ser do banco do Brasil, deve conter 5
           dígitos, sem hifens, pontos ou letras
+```
 
-  utter_salic_erros:
-          Nesta etapa eu posso responder dúvidas sobre eventuais erros do
+---
+**Título:** Salic erros
+
+**Mensagem:** 
+
+```
+Nesta etapa eu posso responder dúvidas sobre eventuais erros do
           sistema SALIC. Como: planilha desaparecida, perda dos dados
           preenchidos e recuperação de senha
 ```
@@ -1653,9 +1664,15 @@ Pra reativar uma proposta indeferida você deve enviar um pedido de reativação
 Basta você entrar no Salic...
 
           clicar em Administrativo > Cadastrar proponente e preencher todos os dados
+```
 
-  utter_processo_prazo:
-          Posso responder suas dúvidas a respeito de Datas
+---
+**Título:** Processo prazo
+
+**Mensagem:** 
+
+```
+Posso responder suas dúvidas a respeito de Datas
           e Prazos do seu projeto. Como: envio do CNAE e desistência de recurso
 ```
 
@@ -1784,14 +1801,26 @@ A captação só pode começar depois que o projeto passa pela fase de
 
           Assim que o projeto é publicado no Diário Oficial da União você pode
           começar a captar recursos.
+```
 
-  utter_captacao_como_captar:
-          Para captar os recursos você deve achar incetivadores. Assim que o projeto é publicado no Diário Oficial da União você pode
+---
+**Título:** Captacao como captar
+
+**Mensagem:** 
+
+```
+Para captar os recursos você deve achar incetivadores. Assim que o projeto é publicado no Diário Oficial da União você pode
           começar a captar recursos. 
           Esse é parte das atribuições do proponente e não há participação do MinC.
+```
 
-  utter_processo_definicao_etapas:
-          O processo possui cinco etapas:
+---
+**Título:** Processo definicao etapas
+
+**Mensagem:** 
+
+```
+O processo possui cinco etapas:
             - Preenchimento
             - Aprovação
             - Admissibilidade
@@ -1823,9 +1852,15 @@ Podemos conversar sobre como submeter um projeto, as etapas, algumas dúvidas op
 
 ```
 Tudo bem, obrigada! Em que posso te ajudar?
+```
 
-  utter_salic:
-          Posso tirar dúvidas sobre o SALIC, por exemplo, como se cadastrar, como recuperar senha, e sobre alguns erros do sistema.
+---
+**Título:** Salic
+
+**Mensagem:** 
+
+```
+Posso tirar dúvidas sobre o SALIC, por exemplo, como se cadastrar, como recuperar senha, e sobre alguns erros do sistema.
 ```
 
 ---
