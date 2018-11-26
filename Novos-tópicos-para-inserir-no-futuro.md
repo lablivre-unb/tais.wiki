@@ -21,7 +21,7 @@ Os tópicos estão divididos em 4 conjuntos:
 | 7 | Capital | 6 | Como fazer a comprovação da despesa executada pelo proponente?; como enviar a prestação de contas do projeto?; Como realizar a comprovação financeira?; Como realizar a comprovação? | |
 | 8 | Processo | 6 | como fazer uma readequação na planilha orçamentaria?; como fazer uma readequação no projeto?; Como readequar um projeto; readequação do projeto lei rouanet; Quando posso readequar o meu; Como fazer uma readequação no projeto?; projeto?; | |
 | 9 | Processo | 5 | conmo fazer alteração no projeto?; Na execução do projeto eu posso fazer alteração ?; posso fazer alteração no projeto?; | |
-| 10 | Processo | 5 | posso fazer prorrogação para entrega da prestaçõa de contas?; posso prorrogar o prazo de entrega da prestação de contas? | |
+| 10 | Processo | 5 | posso fazer prorrogação para entrega da prestaçõa de contas?; posso prorrogar o prazo de entrega da prestação de contas? | https://github.com/lappis-unb/tais/issues/266 |
 | 11 | Lei Rouanet | 5 | como funciona o incentivo fiscal?; Como funciona o processo de incentivo para proponentes?; Como é o incentivo fiscal?;como que funciona processo de incentivo?; | |
 | 12 | Lei Rouanet | 4 | O que é intermediação?; O que siginifica intermediação? | |
 | 13 | Processo | 4 | como faço a alteração do proponente?; Como mudar o proponente do projeto ?; Como proceder para troca de proponente em propostas?; Como realizar a troca de proponente para projetos aprovados?; | |
