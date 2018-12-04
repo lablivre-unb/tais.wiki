@@ -1,6 +1,6 @@
 # Relatório de Entrega Julho a Setembro 2018
 
-[Issue 160](https://github.com/lappis-unb/rouana/issues/160)
+[Issue 160](https://github.com/lappis-unb/tais/issues/160)
 
 ## Objetivos
 
@@ -54,8 +54,8 @@ O principais objetivos foram o teste e finalização dos fluxo da nova versão d
 
 ## Documentos Gerados
 
-- [Análise do Beta](https://github.com/lappis-unb/rouana/wiki/Plano-de-comunica%C3%A7%C3%A3o-com-beta-testers)
-- [Tutorial de instalação do livechat](https://github.com/lappis-unb/rouana/wiki/Instala%C3%A7%C3%A3o-do-Livechat-de-Produ%C3%A7%C3%A3o)
-- [Monitoramento do beta](https://github.com/lappis-unb/rouana/wiki/Processo-de-Monitoramento-do-Beta)
-- [Conteúdo Atual](https://github.com/lappis-unb/rouana/wiki/Mensagens-da-Ta%C3%ADs)
-- Classificação de tópicos: [1](https://github.com/lappis-unb/rouana/wiki/Novos-t%C3%B3picos-para-inserir-no-futuro) [2](https://github.com/lappis-unb/rouana/wiki/Intents-classificados-errado) [3](https://github.com/lappis-unb/rouana/wiki/Sin%C3%B4nimos-de-t%C3%B3picos-existentes) [4](https://github.com/lappis-unb/rouana/wiki/T%C3%B3picos-complicados-para-avaliar)
+- [Análise do Beta](https://github.com/lappis-unb/tais/wiki/Plano-de-comunica%C3%A7%C3%A3o-com-beta-testers)
+- [Tutorial de instalação do livechat](https://github.com/lappis-unb/tais/wiki/Instala%C3%A7%C3%A3o-do-Livechat-de-Produ%C3%A7%C3%A3o)
+- [Monitoramento do beta](https://github.com/lappis-unb/tais/wiki/Processo-de-Monitoramento-do-Beta)
+- [Conteúdo Atual](https://github.com/lappis-unb/tais/wiki/Mensagens-da-Ta%C3%ADs)
+- Classificação de tópicos: [1](https://github.com/lappis-unb/tais/wiki/Novos-t%C3%B3picos-para-inserir-no-futuro) [2](https://github.com/lappis-unb/tais/wiki/Intents-classificados-errado) [3](https://github.com/lappis-unb/tais/wiki/Sin%C3%B4nimos-de-t%C3%B3picos-existentes) [4](https://github.com/lappis-unb/tais/wiki/T%C3%B3picos-complicados-para-avaliar)

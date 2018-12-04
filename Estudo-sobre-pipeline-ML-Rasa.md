@@ -36,9 +36,9 @@ Objetivo: gestão do diálogo entre o usuário e o bot. A principal funcionalida
 - __MAX_HISTORY__
 - augmentation_factor
 
-# [Boas práticas para criação de __intents__](https://github.com/lappis-unb/rouana/wiki/Intents-Eficientes)
+# [Boas práticas para criação de __intents__](https://github.com/lappis-unb/tais/wiki/Intents-Eficientes)
 
-# [Boas práticas para criação de __stories__](https://github.com/lappis-unb/rouana/wiki/Novo-Modelo-de-Di%C3%A1logos)
+# [Boas práticas para criação de __stories__](https://github.com/lappis-unb/tais/wiki/Novo-Modelo-de-Di%C3%A1logos)
 
 # Leitura Sugerida
 

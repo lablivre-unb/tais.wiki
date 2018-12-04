@@ -26,14 +26,14 @@
 - Testar a Taís manualmente 3x ao dia para detectar problemas e comunicar resultados à equipe
 - Monitorar logs 2x ao dia para detectar problemas graves e comunicar resultados à equipe
 - Verificar e-mail de feedback 3x ao dia e comunicar resultados à equipe
-- Enviar um questionário de feedback na quarta-feira à noite. ([Issue #101](https://github.com/lappis-unb/rouana/issues/101))
+- Enviar um questionário de feedback na quarta-feira à noite. ([Issue #101](https://github.com/lappis-unb/tais/issues/101))
 
 ### A partir da segunda semana
 - Testar a Taís manualmente 1x ao dia para detectar problemas e comunicar resultados à equipe
 - Monitorar logs 1x à cada dois dias para detectar problemas graves e comunicar resultados à equipe
 - Verificar e-mail de feedback 3x ao dia e comunicar resultados à equipe
 - Se a participação for muito baixa, enviar um lembrete à cada 15 dias. Avaliar a decisão com a equipe antes de enviar.
-- Enviar um questionário de feedback 1x ao mês. Similar à [Issue #101](https://github.com/lappis-unb/rouana/issues/101).
+- Enviar um questionário de feedback 1x ao mês. Similar à [Issue #101](https://github.com/lappis-unb/tais/issues/101).
 
 # Decisões em aberto
 - Seção no site para agradecer e nomear participantes do beta-teste?
