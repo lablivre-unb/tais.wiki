@@ -17,7 +17,7 @@ When it comes to the workplace, Consuls have clear tendencies that show through 
       
 - Meios de comunicação utilizados  = chatbot 
       
-- Objetivos da persona  = realizar os sonhos dos proponentes priorizando o cumprimento da lei.
+- Objetivos da persona  = realizar os projetos dos proponentes priorizando o cumprimento da lei.
       
 - Desafios da persona  = Aprender as variedades sintáticas e dialetais dos usuários para melhoramento da comunicação, estabelecer uma interação mais natural e confortável para com o usuário compreendendo as intenções/dúvidas do usuário. Sanar dúvidas de forma rápida e eficiente. 
 
