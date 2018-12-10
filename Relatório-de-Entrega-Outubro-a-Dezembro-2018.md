@@ -18,6 +18,12 @@ O objetivo principal deste período foi a melhoria da inteligência da Tais e au
 
 1. Estudo das estruturas internas do Rasa
 
+**Objetivo**
+
+Para podermos melhorar nossa capacidade usar, alterar, e contribuir com o Rasa. Precisamos estudar suas estruturas internas e suas interfaces, para levantar algoritmos e parâmetros que possam ser modificados para o nosso contexto.
+
+**Tarefas**
+
 - Levantar possíveis algoritmos implementados no rasa
 - Investigar quais cabem no nosso contexto
 - Utilizar e testar os algoritmos alterando as estruturas de conversa necessárias
