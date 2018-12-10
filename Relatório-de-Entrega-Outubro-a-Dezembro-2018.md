@@ -30,10 +30,22 @@ Para podermos melhorar nossa capacidade usar, alterar, e contribuir com o Rasa. 
 
 2. Teste de parâmetros do Rasa
 
+**Objetivo**
+
+Cada algoritmos utilizado no rasa possui alguns parâmetros que podem melhorar ou piorar o treinamento. Para melhorar nosso entendimento sobre os algoritmos, precisamos levantar os parametros que devemos modificar, e utilizar um método de hyper-parametrização para testar várias combinações dos parâmetros.
+
+**Tarefas**
+
 - Levantar parâmetros dos algoritmos
 - Testar diferentes parâmetros para identificar os que dão os melhores resultados
 
 3. Atualização do Rasa
+
+**Obejtivo**
+
+A versão anterior que estavamos utilizando era a versão 10, porém o rasa evoluiu bastante para a versão 11, aposentando alguns algoritmos e estruturas e consertando vários bugs que estavamos tendo. Assim para termos acesso as atualizações, precisamos adaptar as estruturas antigas utilizadas.
+
+**Tarefas**
 
 - Atualizar o rasa para a versão 11
 - Evolução do connector com o rocketchat
