@@ -16,7 +16,7 @@ O objetivo principal deste período foi a melhoria da inteligência da Tais e au
 
 ## Funcionalidades
 
-1. Estudo das estruturas internas do Rasa
+### Estudo das estruturas internas do Rasa
 
 **Objetivo**
 
@@ -28,7 +28,7 @@ Para podermos melhorar nossa capacidade usar, alterar, e contribuir com o Rasa. 
 - Investigar quais cabem no nosso contexto
 - Utilizar e testar os algoritmos alterando as estruturas de conversa necessárias
 
-2. Teste de parâmetros do Rasa
+### Teste de parâmetros do Rasa
 
 **Objetivo**
 
@@ -39,7 +39,7 @@ Cada algoritmos utilizado no rasa possui alguns parâmetros que podem melhorar o
 - Levantar parâmetros dos algoritmos
 - Testar diferentes parâmetros para identificar os que dão os melhores resultados
 
-3. Atualização do Rasa
+### Atualização do Rasa
 
 **Obejtivo**
 
@@ -51,7 +51,7 @@ A versão anterior que estavamos utilizando era a versão 10, porém o rasa evol
 - Evolução do connector com o rocketchat
 - Reestruturar os containers para comportar a atualização
 
-4. Cadastro de novas perguntas e respostas
+### Cadastro de novas perguntas e respostas
 
 - Levantamento dos conhecimentos pendentes da Taís
 - Priorização dos conhecimentos
@@ -59,16 +59,16 @@ A versão anterior que estavamos utilizando era a versão 10, porém o rasa evol
 - Cadastro das perguntas e repostas
 - Teste do novo conhecimento
 
-5. Melhoria das respostas já cadastradas
+### Melhoria das respostas já cadastradas
 
 - Revisão dos textos escritos
 - Melhoria das perguntas e textos de repostas
 
-6. Ambiente de produção
+### Ambiente de produção
 
 - Configuração dos livechat na página inicial da lei rouanet
 
-7. Integração entre o Rasa e Rocketchat
+### Integração entre o Rasa e Rocketchat
 
 - Desenvolvimento do tracker store para o elasticsearch
 - Levantamento da stack do elasticsearch
