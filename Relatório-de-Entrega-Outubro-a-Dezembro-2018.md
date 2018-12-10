@@ -41,7 +41,7 @@ Cada algoritmos utilizado no rasa possui alguns parâmetros que podem melhorar o
 
 ### Atualização do Rasa
 
-**Obejtivo**
+**Objetivo**
 
 A versão anterior que estavamos utilizando era a versão 10, porém o rasa evoluiu bastante para a versão 11, aposentando alguns algoritmos e estruturas e consertando vários bugs que estavamos tendo. Assim para termos acesso as atualizações, precisamos adaptar as estruturas antigas utilizadas.
 
@@ -53,6 +53,12 @@ A versão anterior que estavamos utilizando era a versão 10, porém o rasa evol
 
 ### Cadastro de novas perguntas e respostas
 
+**Objetivo**
+
+Para expandir o conhecimento da Taís foi necessário levantar e priorizar novas perguntas e respostas que ela deveria responder, junto ao MinC.
+
+**Tarefas**
+
 - Levantamento dos conhecimentos pendentes da Taís
 - Priorização dos conhecimentos
 - Estruturação do conhecimento em perguntas e respotas
@@ -61,14 +67,32 @@ A versão anterior que estavamos utilizando era a versão 10, porém o rasa evol
 
 ### Melhoria das respostas já cadastradas
 
+**Objetivo**
+
+As respostas que já existiam, precisavam ser revistas para ficar mais assertivas e com melhor linguagem.
+
+**Tarefas**
+
 - Revisão dos textos escritos
 - Melhoria das perguntas e textos de repostas
 
 ### Ambiente de produção
 
+**Objetivo**
+
+Para disponibilizar a Taís em produção para uso dos usuários. É necessário configurar o ambiente de produção para disponibilizar o chat no portal da lei rouanet.
+
+**Tarefas**
+
 - Configuração dos livechat na página inicial da lei rouanet
 
 ### Integração entre o Rasa e Rocketchat
+
+**Objetivo**
+
+
+
+**Tarefas**
 
 - Desenvolvimento do tracker store para o elasticsearch
 - Levantamento da stack do elasticsearch
