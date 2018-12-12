@@ -1277,7 +1277,18 @@ O limite para pagamento de cachês artísticos por apresentação é:
           R$ 90 mil para grupos artísticos e para grupos de modelos de desfiles de moda;
           No caso de orquestras, os valores são: R$ 2.250 mil por músico e R$ 45 mil para o maestro; A aprovação de valores superiores aos definidos acima poderá ser feita pelo plenário da Comissão Nacional de Incentivo à Cultura (CNIC), a depender das justificativas apresentadas pelo proponente e pela área técnica.
 ```
+---
+**Título:** Lei Rouanet Democratizacao
 
+**Mensagem:**
+
+```
+ A formação de plateia não é mais obrigatória e não é mais utilizado desde a IN 5.
+ Já a democratização ao acesso são medidas previstas nos artigos 20 e 21 da IN 
+ que promovem e ampliam a possibilidade de fruição dos bens, produtos e ações culturais,
+ em especial para as camadas da população menos assistidas ou excluídas do exercício de seus diretos culturais 
+ por sua condição socioeconômica ou outras circunstancias. 
+```
 ---
 **Título:** Lei rouanet etapas aprovacao projeto
 

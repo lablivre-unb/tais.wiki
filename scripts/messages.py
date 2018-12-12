@@ -4,7 +4,7 @@ import argparse
 
 """
 Example of usage:
-python scripts/messages.py -bp '../rouana/' -mp 'Mensagens-da-Taís.md'
+python scripts/messages.py -bp '../tais/' -mp 'Mensagens-da-Taís.md'
 """
 parser = argparse.ArgumentParser()
 

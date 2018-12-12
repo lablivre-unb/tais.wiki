@@ -14,7 +14,7 @@ Se o bot estiver offline e deslogado na instancia da Rocket.Chat deve-se:
 
 Verifique se toda a stack do gitlab foi executada corretamente;
 
-* Acesse o [service do bot](https://gitlab.com/lappis-unb/services/rouana);
+* Acesse o [service do bot](https://gitlab.com/lappis-unb/services/tais);
 * Caso tenha falhado reinicie a stack clicando em **CI/CD**->**pipelines**->**failed** (última execução);
 * Se o problema persistir verique o tópico **Bot está offline** abaixo;
 
@@ -41,7 +41,7 @@ Independete do problema ou se foi resolvido ou não, avise o time do status e da
 
 ## Papel do Monitor
 
-O papel do monitor está descrito [aqui](https://github.com/lappis-unb/rouana/wiki/Plano-de-comunica%C3%A7%C3%A3o-com-beta-testers#a-partir-da-segunda-semana)
+O papel do monitor está descrito [aqui](https://github.com/lappis-unb/tais/wiki/Plano-de-comunica%C3%A7%C3%A3o-com-beta-testers#a-partir-da-segunda-semana)
 
 * Essa é a escala de monitores:
 
