@@ -28,8 +28,8 @@ services:
       - PORT=3000
       - ROOT_URL=https://chat.tais.lappis.rocks
       - MONGO_URL=mongodb://mongo:27017/rocketchat
-      - ADMIN_USERNAME=admin
-      - ADMIN_PASS=lappisunb
+      - ADMIN_USERNAME=<ADMIN_USERNAME>
+      - ADMIN_PASS=<ADMIN_PASS>
     ports:
       - 3000:3000
     depends_on:
