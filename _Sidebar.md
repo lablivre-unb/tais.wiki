@@ -3,7 +3,7 @@
 - [Desenvolvimento](//tais.dev.lappis.rocks)
 - [Homologação](//tais.lappis.rocks)
 - [Produção](http://rouanet.cultura.gov.br/rouanet-bot-teste/)
-- [[Acesso e configuração dos Ambientes|Acesso-e-Configuração-Ambientes.md]]
+- [[Acesso e configuração dos Ambientes|Acesso-e-Configuração-Ambientes]]
 
 ### Homologações e Betas
 - [[1.0.0 (hubot-natural)|Rouana-Homologação-v1.0]]
