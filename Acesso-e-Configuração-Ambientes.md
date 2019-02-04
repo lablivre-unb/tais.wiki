@@ -136,7 +136,7 @@ volumes:
 
 Os serviços do ambiente de produção estão sendo executados em uma máquina virtual na infraestrutura do MINC.
 
-**Tais Produção:** A Tais do ambiente de produção está disponível via chat no portal da Lei Rouanet: http://rouanet.cultura.gov.br/rouanet-bot-teste/.
+**Tais Produção:** A Tais do ambiente de produção está disponível via chat no portal da Lei Rouanet: http://rouanet.cultura.gov.br/.
 
 **RocketChat Produção:** https://lappis.cultura.gov.br/home.
 
