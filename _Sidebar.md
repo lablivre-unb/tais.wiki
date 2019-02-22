@@ -22,6 +22,8 @@
  - [[Sinônimos de tópicos existentes]]
  - [[Tópicos complicados para avaliar]]
  - [[Sugestões de Fluxo]]
+ - [[intents_depreciadas]]
+ - [[utters_depreciadas]]
 
 ### Apresentações
 
