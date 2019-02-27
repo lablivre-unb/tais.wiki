@@ -16,6 +16,6 @@
 
 ![image](https://user-images.githubusercontent.com/38738836/53496480-e1cc5380-3a80-11e9-85e0-24fd4dd344b8.png)
 
-* Desses dados gera uma matriz pelo script permite visualizar a distribuição de confiança para todas as previsões
+* Desses dados gera uma matriz pelo script que permite visualizar a distribuição de confiança para todas as previsões
 
 ![image](https://user-images.githubusercontent.com/38738836/53496994-f4935800-3a81-11e9-99df-cbd19f1af336.png)
