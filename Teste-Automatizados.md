@@ -21,9 +21,5 @@
 
   * Desses dados gera uma matriz pelo script que permite visualizar a distribuição de confiança para todas as previsões
 
-
-
-  Essa matriz nos permite visualizar a relação entre as utters esperadas (criadas pelos testes) e as utters ocorridas, priorizando o fluxo em que a conversa seguem e a intenções que as correspondem. Forma-se uma matriz quadrada onde sua coluna 0 e linha 0 são respectivamente, a quantidade de utters esperadas que correlacionaram com as utters ocorridas + as utters esperadas que não resultaram em nenhum valor e a action_list (o numero de intenções no teste). 
-Há apenas uma exceção nesse quesito, quando houver um texto que retorne o fallback, ele criará uma matriz onde a coluna 0 e linha 0 são respectivamente, fallback e NONE o que fará a utter esperada cair no fallback.
-
-
+  * Essa matriz nos permite visualizar a relação entre as utters esperadas (criadas pelos testes) e as utters ocorridas, priorizando o fluxo em que a conversa seguem e a intenções que as correspondem. Forma-se uma matriz quadrada onde sua coluna 0 e linha 0 são respectivamente, a quantidade de utters esperadas que correlacionaram com as utters ocorridas + as utters esperadas que não resultaram em nenhum valor e a action_list (o numero de intenções no teste).  
+  * Há apenas uma exceção nesse quesito, quando houver um texto que retorne o fallback, ele criará uma matriz onde a coluna 0 e linha 0 são respectivamente, fallback e NONE o que fará a utter esperada cair no fallback.
