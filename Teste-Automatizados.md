@@ -8,7 +8,7 @@ O documento em si, relata as formas disponíveis que a plataforma nos oferece de
 
 ### Estruturação do arquivo de analise
 
-* Sabe-se que o teste do Rasa nos possibilita avaliar o fluxo de ponta a ponta, com as intenções pré definidas pelo mesmo, desta forma, ele nos disponibiliza uma forma de visualização desse teste no qual ele nos fornece:
+Sabe-se que o teste do Rasa nos possibilita avaliar o fluxo de ponta a ponta, com as intenções pré definidas pelo mesmo, desta forma, ele nos disponibiliza uma forma de visualização desse teste no qual ele nos fornece:
   
   * "precision" - quantidade de utter esperada dividida pela quantidade de utter ocorrida
   * "recall" - porcentagem de respostas que corresponderam a utter esperada.
