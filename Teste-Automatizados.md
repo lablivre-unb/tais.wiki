@@ -28,7 +28,9 @@ Há apenas uma exceção nesse quesito, quando houver um texto que retorne o fal
 
 ![image](https://user-images.githubusercontent.com/38738836/54153840-48595600-441f-11e9-834d-3ef68fcc0484.png)
 
-Assim, pode-se dizer que as linhas das colunas são a utters esperadas e as colunas são as utters  ocorridas, e os números é a quantidade de vezes que ela foi utilizada naquele meio no fluxo da conversa e quando relacionadas com as utters correspondentes este número irá ficar na diagonal principal sinalizando a quantidade de vezes de correspondência.
+
+
+Pode-se dizer que as linhas são a utters esperadas e as colunas são as utters ocorridas, e os números é a quantidade de vezes que ela foi utilizada naquele meio no fluxo da conversa e quando relacionadas com as utters correspondentes este número irá ficar na diagonal principal sinalizando a quantidade de vezes de correspondência.
 
 ![image](https://user-images.githubusercontent.com/38738836/54154203-1c8aa000-4420-11e9-8181-7eacdced485d.png)
 
