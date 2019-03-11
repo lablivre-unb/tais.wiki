@@ -30,11 +30,11 @@ Há apenas uma exceção nesse quesito, quando houver um texto que retorne o fal
 
 
 
-Pode-se dizer que as linhas são a utters esperadas e as colunas são as utters ocorridas, e os números são as quantidades de vezes que uma utter corresponde a outra ou deixa dde corresponder naquele fluxo da conversa. Quando as utters esperadas são relacionadas com as corretas utters ocorridas este número irá ficar na diagonal principal sinalizando a quantidade de vezes de correspondência.
+Pode-se dizer que as linhas são a utters_esperadas e as colunas são as utters_ocorridas, e os números são as quantidades de vezes que uma utter corresponde a outra ou deixa dde corresponder naquele fluxo da conversa. Quando as utters esperadas são relacionadas com as corretas utters_ocorridas este número irá ficar na diagonal principal sinalizando a quantidade de vezes de correspondência.
 
 ![image](https://user-images.githubusercontent.com/38738836/54154203-1c8aa000-4420-11e9-8181-7eacdced485d.png)
 
-Nessa matriz acima pode-se percebe que existem dois números fora da diagonal principal, eles correspondem a utters que não corresponderam a sua respectiva resposta esperada. No número fora da diagonal na linha 0, conclui-se que é uma ação que ocorreu de algum utter que não foi esperada, já no segundo número fora da diagonal é uma utter esperada que não correspondeu a utter ocorrida.
+Nessa matriz acima pode-se percebe que existem dois números fora da diagonal principal, eles correspondem a utters que não corresponderam a sua respectiva resposta esperada. No número fora da diagonal na linha 0, conclui-se que uma ação ocorreu de algum utter_ocorrida não foi esperada, já no segundo número fora da diagonal é uma utter_esperada que não correspondeu a utter_ocorrida.
 
 #### Conclusão/Falhas
 
