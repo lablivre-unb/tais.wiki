@@ -9,7 +9,7 @@
 ### Uso da teste e sua funcionalidade dentro do projeto
 * Sabe-se que o teste do Rasa nos possibilita avaliar o fluxo de ponta a ponta, com as intenções pré definidas pelo mesmo, desta forma, ele nos disponibiliza uma forma de visualização desse teste no qual ele nos fornece:
   
-  * "precision" - precisão de correlação ao exemplo do Rasa NLU com a intent.
+  * "precision" - quantidade de utter esperada dividida pela quantidade de utter ocorrida
   * "recall" - porcentagem de respostas que corresponderam a utter esperada.
   * "f1-score" - a porcentagem de relação da precisão com o recall, sendo (2x precisão x recall) / (precisão + recall)
   * "support" - o tanto de vezes que teste utiliza o componente.
