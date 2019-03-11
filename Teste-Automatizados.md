@@ -6,7 +6,8 @@
 ![image](https://user-images.githubusercontent.com/38738836/53493800-0291aa80-3a7b-11e9-82d6-1ba0f6530747.png)
 
 
-### Uso da teste e sua funcionalidade dentro do projeto
+### Estruturação do arquivo de analise
+
 * Sabe-se que o teste do Rasa nos possibilita avaliar o fluxo de ponta a ponta, com as intenções pré definidas pelo mesmo, desta forma, ele nos disponibiliza uma forma de visualização desse teste no qual ele nos fornece:
   
   * "precision" - quantidade de utter esperada dividida pela quantidade de utter ocorrida
@@ -16,6 +17,13 @@
 
 ![image](https://user-images.githubusercontent.com/38738836/53496480-e1cc5380-3a80-11e9-85e0-24fd4dd344b8.png)
 
-* Desses dados gera uma matriz pelo script que permite visualizar a distribuição de confiança para todas as previsões
+#### Matriz:
 
-![image](https://user-images.githubusercontent.com/38738836/53496994-f4935800-3a81-11e9-99df-cbd19f1af336.png)
+  * Desses dados gera uma matriz pelo script que permite visualizar a distribuição de confiança para todas as previsões
+
+
+
+  Essa matriz nos permite visualizar a relação entre as utters esperadas (criadas pelos testes) e as utters ocorridas, priorizando o fluxo em que a conversa seguem e a intenções que as correspondem. Forma-se uma matriz quadrada onde sua coluna 0 e linha 0 são respectivamente, a quantidade de utters esperadas que correlacionaram com as utters ocorridas + as utters esperadas que não resultaram em nenhum valor e a action_list (o numero de intenções no teste). 
+Há apenas uma exceção nesse quesito, quando houver um texto que retorne o fallback, ele criará uma matriz onde a coluna 0 e linha 0 são respectivamente, fallback e NONE o que fará a utter esperada cair no fallback.
+
+
