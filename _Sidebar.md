@@ -40,6 +40,7 @@
 - [[Estudo sobre pipeline do RASA|Estudo-sobre-pipeline-ML-Rasa]]
 - [[Estudo sobre intents eficientes|Intents-Eficientes]]
 - [[Estudo sobre refinamento da Taís|Tais-Refinamento-v2.0]]
+- [[Estudo de ferramentas de edição de conteúdo|estudo-de-ferramentas-de-gerenciamento-de-conteudo]]
 
 ### Manutenção/Desenvolvimento
 
