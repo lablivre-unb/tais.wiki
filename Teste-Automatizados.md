@@ -30,7 +30,7 @@ Há apenas uma exceção nesse quesito, quando houver um texto que retorne o fal
 
 
 
-Pode-se dizer que as linhas são a utters esperadas e as colunas são as utters ocorridas, e os números é a quantidade de vezes que ela foi utilizada naquele meio no fluxo da conversa e quando relacionadas com as utters correspondentes este número irá ficar na diagonal principal sinalizando a quantidade de vezes de correspondência.
+Pode-se dizer que as linhas são a utters esperadas e as colunas são as utters ocorridas, e os números são as quantidades de vezes que uma utter corresponde a outra ou deixa dde corresponder naquele fluxo da conversa. Quando as utters esperadas são relacionadas com as corretas utters ocorridas este número irá ficar na diagonal principal sinalizando a quantidade de vezes de correspondência.
 
 ![image](https://user-images.githubusercontent.com/38738836/54154203-1c8aa000-4420-11e9-8181-7eacdced485d.png)
 
