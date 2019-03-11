@@ -19,7 +19,7 @@ Sabe-se que o teste do Rasa nos possibilita avaliar o fluxo de ponta a ponta, co
 
 #### Matriz:
 
-  * Desses dados gera uma matriz pelo script que permite visualizar a distribuição de confiança para todas as previsões
+Desses dados gera uma matriz pelo script que permite visualizar a distribuição de confiança para todas as previsões
 
 ![image](https://user-images.githubusercontent.com/38738836/54153945-92423c00-441f-11e9-9c56-3c3c541625ac.png)
 
