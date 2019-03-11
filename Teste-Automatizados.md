@@ -21,5 +21,24 @@
 
   * Desses dados gera uma matriz pelo script que permite visualizar a distribuição de confiança para todas as previsões
 
-  * Essa matriz nos permite visualizar a relação entre as utters esperadas (criadas pelos testes) e as utters ocorridas, priorizando o fluxo em que a conversa seguem e a intenções que as correspondem. Forma-se uma matriz quadrada onde sua coluna 0 e linha 0 são respectivamente, a quantidade de utters esperadas que correlacionaram com as utters ocorridas + as utters esperadas que não resultaram em nenhum valor e a action_list (o numero de intenções no teste).  
-  * Há apenas uma exceção nesse quesito, quando houver um texto que retorne o fallback, ele criará uma matriz onde a coluna 0 e linha 0 são respectivamente, fallback e NONE o que fará a utter esperada cair no fallback.
+![image](https://user-images.githubusercontent.com/38738836/54153945-92423c00-441f-11e9-9c56-3c3c541625ac.png)
+
+  * Essa matriz nos permite visualizar a relação entre as utters esperadas (criadas pelos testes) e as utters ocorridas, priorizando o fluxo em que a conversa seguem e a intenções que as correspondem, como pode ser visto no exemplo acima onde todas as utters esperadas correlacionam com as utters ocorridas. Forma-se uma matriz quadrada onde sua coluna 0 e linha 0 são respectivamente, a quantidade de utters esperadas que correlacionaram com as utters ocorridas + as utters esperadas que não resultaram em nenhum valor e a action_list (o numero de intenções no teste).  
+  * Há apenas uma exceção nesse quesito, quando houver um texto que retorne o fallback, ele criará uma matriz onde a coluna 0 e linha 0 são respectivamente, fallback e NONE o que fará a utter esperada cair no fallback. Isso pode ser visto na imagem abaixo no qual o texto retornou um fallback e o esperado era uma utter na ultima linha.
+
+![image](https://user-images.githubusercontent.com/38738836/54153840-48595600-441f-11e9-834d-3ef68fcc0484.png)
+
+  * Assim, pode-se dizer que as linhas das colunas são a utters esperadas e as colunas são as utters  ocorridas, e os números é a quantidade de vezes que ela foi utilizada naquele meio no fluxo da conversa e quando relacionadas com as utters correspondentes este número irá ficar na diagonal principal sinalizando a quantidade de vezes de correspondência.
+
+![image](https://user-images.githubusercontent.com/38738836/54154203-1c8aa000-4420-11e9-8181-7eacdced485d.png)
+
+  * Nessa matriz acima pode-se percebe que existem dois números fora da diagonal principal, eles correspondem a utters que não corresponderam a sua respectiva resposta esperada.
+  * No número fora da diagonal na linha 0, conclui-se que é uma ação que ocorreu de algum utter que não foi esperada, já no segundo número fora da diagonal é uma utter esperada que não correspondeu a utter ocorrida.
+
+#### Conclusão/Falhas
+
+  * Não há como negar que o teste faz uma varredura de ponta a ponta na história criada e correlaciona-la com o que realmente irá responder, julgando o fluxo e a intent que as utters correspondem.
+  * Entretanto a visualização é limitada e de difícil compreensão para uso imediato, tem-se necessidade de um estudo sobre os resultados gerados e vários testes para a compreensão do mesmo.
+  * Ao encontrar um erro no fluxo, não há uma possibilidade de visibilidade do cume do problema, nesse caso é necessário a revisão de todo o código até o encontro do erro.
+
+### Uso  
