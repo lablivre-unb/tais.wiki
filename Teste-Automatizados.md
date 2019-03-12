@@ -34,7 +34,7 @@ Pode-se dizer que as linhas são a utters_esperadas e as colunas são as utters_
 
 ![image](https://user-images.githubusercontent.com/38738836/54154203-1c8aa000-4420-11e9-8181-7eacdced485d.png)
 
-Nessa matriz acima pode-se percebe que existem dois números fora da diagonal principal, eles correspondem a utters que não corresponderam a sua respectiva resposta esperada. No número fora da diagonal na linha 0, conclui-se que é uma ação que ocorreu de algum utter que não foi esperada, já no segundo número fora da diagonal é uma utter esperada que não correspondeu a utter_ocorrida.
+Nessa matriz acima pode-se perceber que existem dois números fora da diagonal principal, eles correspondem a utters que não corresponderam a sua respectiva resposta esperada. No número fora da diagonal na linha 0, conclui-se que é uma ação que ocorreu de algum utter que não foi esperada, já no segundo número fora da diagonal é uma utter esperada que não correspondeu a utter_ocorrida.
 
 #### Conclusão/Falhas
 
