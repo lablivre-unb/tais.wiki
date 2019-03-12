@@ -25,6 +25,7 @@
 
 <!-- Lei Rouanet  -->
 ## intent:lei_rouanet_receber_incetivo_de_parentes
+`Feedback do Maia: essa intent é de conteúdo real e deve voltar para a base de conhecimento da Tais`
 - meus parentes podem incentivar meu projeto
 - meus pais e tios podem incentivar meu projeto
 - tem problema parentes incentivarem projetos
@@ -49,6 +50,7 @@
 - pais
 
 ## intent:lei_rouanet_democratizacao
+`Feedback do Maia: essa intent é de conteúdo real e deve voltar para a base de conhecimento da Tais`
 - o que é democratização do acesso e formação de plateia
 - o que é democratização ao acesso
 - o que é formação de plateia
@@ -72,6 +74,7 @@
 
 <!-- Processo  -->
 ## intent:processo_periodo
+`Feedback do Maia: essa intent é de conteúdo real e deve voltar para a base de conhecimento da Tais`
 - que data devo apresentar proposta
 - qual data devo me inscrever
 - que época devo enviar proposta
