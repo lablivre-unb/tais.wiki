@@ -41,7 +41,7 @@
 - [[Estudo sobre intents eficientes|Intents-Eficientes]]
 - [[Estudo sobre refinamento da Taís|Tais-Refinamento-v2.0]]
 - [[Estudo de ferramentas de edição de conteúdo|estudo-de-ferramentas-de-gerenciamento-de-conteudo]]
-- [[Estudo de teste automatizado|Teste-Automatizados
+- [[Estudo de teste automatizado|Testes-Automatizados]]
 
 ### Manutenção/Desenvolvimento
 
