@@ -38,7 +38,7 @@ Nessa matriz acima pode-se percebe que existem dois números fora da diagonal pr
 
 #### Conclusão/Falhas
 
-  * Não há como negar que o teste faz uma varredura de ponta a ponta na história criada e correlaciona-la com o que realmente irá responder, julgando o fluxo e a intent que as utters correspondem.
+  * Não há como negar que o teste faz uma varredura de ponta a ponta na história criada e a correlaciona com o que realmente irá responder, julgando o fluxo e a intent que as utters correspondem.
   * Entretanto a visualização é limitada e de difícil compreensão para uso imediato, tem-se necessidade de um estudo sobre os resultados gerados e vários testes para a compreensão do mesmo.
   * Ao encontrar um erro no fluxo, não há uma possibilidade de visibilidade do cume do problema, nesse caso é necessário a revisão de todo o código até o encontro do erro.
 
