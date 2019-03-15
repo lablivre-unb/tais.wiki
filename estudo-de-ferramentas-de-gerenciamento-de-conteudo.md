@@ -5,7 +5,7 @@ Tabela referente ao estudo de ferramentas de apoio a construção de um gerencia
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|---|
 | Xenioo  | Sim  | Sim  | Difícil  | 0  | 0  | 0  | 0  | Sim  | Sim  | Sim  | 03/10/2018  | HTML/ C# |
 | BotPress  | Não  | Sim  |   | 6.978  | 695  | 70  | 10  |   |   |   | 10/03/2019  |   |
-| Recast.Ai |   |   |   |   |   |   |   |   |   |   |   |   |
+| Articulate | Não  | Sim  |   | 250  | 67  | 68  | 0  |   |   |   | 14/03/2019  | React Native / JavaScript  |
 |   |   |   |   |   |   |   |   |   |   |   |   |   |
 |   |   |   |   |   |   |   |   |   |   |   |   |   |
 |   |   |   |   |   |   |   |   |   |   |   |   |   |
