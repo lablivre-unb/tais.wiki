@@ -16,9 +16,9 @@ gerenciador de **inserção, edição e remoção** de conteúdo.
 | Nome da Ferramenta  |  Pago? (Sim/Não) | OpenSource? (Sim/Não)| Quant. Star  | Quant. Fork  | Quant. Issue | Quant. PR | Adiciona Conteúdo? (Sim/Não) | Remove Conteúdo? (Sim/não) | Edita Conteúdo? (Sim/Não) | Data da última atualização | Linguagem |
 |:---------------------------------------------------:|:---:|:---:|:------:|:---:|:---:|:--:|:----:|:----:|:----:|:-----------:|---------------|
 |[Xenioo](https://www.xenioo.com/en/)                 | Sim | Sim | 0      | 0   | 0   | 0  | Sim  | Sim  | Sim  | 03/10/2018  | HTML / C#     |
-|[BotPress](https://botpress.io/)                     | Não | Sim | 6.978  | 695 | 70  | 10 |      |      |      | 10/03/2019  | javascript    |
-|[Articulate](https://github.com/samtecspg/articulate)| Não | Sim | 250    | 67  | 68  | 0  |      |      |      | 14/03/2019  | React Native  |
-|[Flow.ai](https://flow.ai/)                          |||||||||||||
+|[BotPress](https://botpress.io/)                     | Não | Sim | 6.978  | 695 | 70  | 10 | Sim  | Sim  | Sim  | 10/03/2019  | javascript    |
+|[Articulate](https://github.com/samtecspg/articulate)| Não | Sim | 250    | 67  | 68  | 0  | Sim  | Sim  | Sim  | 14/03/2019  | React Native  |
+|[rasaui](https://github.com/paschmann/rasa-ui)       | Não | Sim | 433    | 179 | 19  | 2  | Sim  | Sim  | Sim  | 14/03/2019  | Angular  |
 
 ## Descrição das ferramentas
 
@@ -56,6 +56,14 @@ permite o uso do `rasa-nlu` para identificação das `intents` mas não permite
 a utilização do `rasa-core`. Esta ferramenta também não permite a importação
 de arquivos como `domain.yml`.
 
+**Prós:**
+
+Plataforma de desenvolvimento de chatbots completa
+
+**Contras:**
+
+Não permite importar um bot pronto e não tem integração com rasa_core
+
 ### Articulate
 
 Articulate é uma plataforma bem completa no gerenciamento de `chatbots`.
@@ -75,4 +83,22 @@ para importação e gerenciamento de um `chatbot` pronto, então grandes mudanç
 são necessárias na interface e também na `api`. O entendimento do uso do
 `elasticsearh` e adapatação pro contexto também é importante.
 
-### Flow.ai
+**Prós:**
+
+Inteface muito bonita e completa.
+
+**Contras:**
+
+Permite a exportação de um arquivo json com a "mente" do chatbot, mas não permite nenhuma integração com um chatbot pronto.
+
+### rasaui
+
+Plataforma completa e com uma comunidade grande, tem como objetivo atacar praticamente todos os desafios do desenvolvimento de um chatbot feito com rasa. Porém não conseguimos executar a plataforma, seguindo o [README](https://github.com/paschmann/rasa-ui/blob/master/README.md) do projeto, após executar o comando referente ao `docker-compose` toda a `stack` do projeto é levantada, porém a integração com o banco `postgresql` simplesmente não funciona. Não existe nenhuma documentação sobre este problema, e não econtramos a solução. Aparentemente o problema está na migração do banco.
+
+**Prós:**
+
+Plataforma que propõe uma solução completa para o desenvolvimento de um chatbot feito com RASA.
+
+**Contras:**
+
+Não funcionou no período de teste, e não encontramos a solução.
