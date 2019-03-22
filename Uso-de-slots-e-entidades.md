@@ -51,6 +51,47 @@ class ActionInformacaoProjeto(Action):
     pronac = tracker.current_slot_values()['pronac']
 ```
 
+#### Definindo o valor de um *Slot* a partir de uma *Custom Action*
+
+```python
+from rasa_core_sdk.actions import Action
+from rasa_core_sdk.events import SlotSet
+import requests
+
+class ActionTipoDeProjeto(Action):
+    def name(self):
+        return "tipo_de_projeto"
+
+    // Descobrir tipo de porjeto
+    def run(self, dispatcher, tracker, domain):
+        url = "http://projetos.com"
+        data = requests.get(url).json
+        return [SlotSet("tipo_de_projeto", data["tipo_de_projeto"])]
+```
+
+#### Definindo comportamento do bot de acordo com o *Slot*
+
+Uma vez que os valores possíveis para um *slot* foram definidos no `domain`, deve-se escrever exemplos de caminhos a serem seguidos de acordo com o valor captado. Ex:
+
+```yml
+# story_01
+* cumprimentar
+  - action_tipo_de_projeto
+  - slot{"tipo_de_projeto" : "tipo_1"}
+  - utter_projeto_tipo_1
+
+# story_02
+* cumprimentar
+  - action_tipo_de_projeto
+  - slot{"tipo_de_projeto" : "tipo_2"}
+  - utter_projeto_tipo_2
+
+```
+
+#### Tipos de *Slots*
+
+* ###### Text
+
 
 
 ##### Referências:
