@@ -2,7 +2,7 @@
 
 Os *Slots* funcionam como a memória do *Bot*. As informações dos *slots* serão armazenadas na forma de pares de *chaves-valores*.
 
-Os *Slots* podem ou não influencia na tomada de decisões do bot, de acordo com o seu tipo.
+Os *Slots* podem ou não influenciar na tomada de decisões do bot, de acordo com o seu tipo.
 
 O tipo *text* pode ser utilizado para coleta de informações diretas do usuário, por exemplo para pegar o nome de uma cidade, de um local, o CPF do usuário, etc. Para este tipo, durante o fluxo de conversa, só é possível saber quando o *slot* foi preenchido ou não.
 
@@ -62,7 +62,7 @@ class ActionTipoDeProjeto(Action):
     def name(self):
         return "tipo_de_projeto"
 
-    // Descobrir tipo de porjeto
+    // Descobrir tipo de projeto
     def run(self, dispatcher, tracker, domain):
         url = "http://projetos.com"
         data = requests.get(url).json
@@ -91,7 +91,42 @@ Uma vez que os valores possíveis para um *slot* foram definidos no `domain`, de
 #### Tipos de *Slots*
 
 * ###### Text
+  Slots utilizados para preferências do usuário, são necessários serem preenchidos para seguir pelo fluxo correto.
+  `rasa_core.slots.Slot` receberá o valor `1` caso esteja preenchido e `0` caso não tenha sido preenchido ainda.
 
+* ###### Bool
+  Utilizado para slots binarios, de `True`ou `False`.
+
+* ###### Categorical
+  Slots em que é atribuído um valor de uma lista de opções de valores pré definida. Veja o exemplo:
+  ```
+  slots:
+    risk_level:
+        type: categorical
+        values:
+        - low
+        - medium
+        - high
+  ```
+
+* ###### Float
+  Utilizado para valores continuos. Pode ser estabelecido um valor minimo e máximo, onde, caso tente preencher o slot com um valor que ultrapassa esses estabelecidos,será preenchido com o valor ultrapassado.
+  Exemplo:
+  ```
+  slots:
+   temperature:
+      type: float
+      min_value: -100.0
+      max_value:  100.0
+  ```
+
+* ###### List
+  Utilizado para slots que armazenamuma lista de valores.
+
+* ###### Unfeaturized
+  Slots que não devem afetar o fluxo de conversa devem receber esse valor. Seu valor não influencia a previsão da proxima ação a ser chamada.
+
+  <!-- Colocar o slot filling >
 
 
 ##### Referências:
