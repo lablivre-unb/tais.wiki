@@ -62,7 +62,7 @@ class ActionTipoDeProjeto(Action):
     def name(self):
         return "tipo_de_projeto"
 
-    // Descobrir tipo de projeto
+    ## Descobrir tipo de projeto
     def run(self, dispatcher, tracker, domain):
         url = "http://projetos.com"
         data = requests.get(url).json
