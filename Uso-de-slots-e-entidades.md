@@ -22,7 +22,7 @@ slots:
 
 Dentro das *intents* deve-se definir exemplos de *entities*, que terão seu valores preenchidos de acordo com o *slot* correspondente:
 
-```
+``` markdown
 ## intent:pronac
 - meu pronac é [1234567](pronac)
 - [98765](pronac)
@@ -99,7 +99,7 @@ Uma vez que os valores possíveis para um *slot* foram definidos no `domain`, de
 
 * ###### Categorical
   Slots em que é atribuído um valor de uma lista de opções de valores pré definida. Veja o exemplo:
-  ```
+  ``` yml
   slots:
     risk_level:
         type: categorical
@@ -112,7 +112,7 @@ Uma vez que os valores possíveis para um *slot* foram definidos no `domain`, de
 * ###### Float
   Utilizado para valores continuos. Pode ser estabelecido um valor minimo e máximo, onde, caso tente preencher o slot com um valor que ultrapassa esses estabelecidos,será preenchido com o valor ultrapassado.
   Exemplo:
-  ```
+  ``` yml
   slots:
    temperature:
       type: float
@@ -126,7 +126,94 @@ Uma vez que os valores possíveis para um *slot* foram definidos no `domain`, de
 * ###### Unfeaturized
   Slots que não devem afetar o fluxo de conversa devem receber esse valor. Seu valor não influencia a previsão da proxima ação a ser chamada.
 
-  <!-- Colocar o slot filling >
+  <!-- Colocar o slot filling -->
+
+  #### *Slots Filling*:
+
+   Uma forma comum de conversação de chatbot é ir coletando informações do usuário, isso é chamado de *slot filling*. Para coletar várias informações seguidas no Rasa é recomendado o uso de *FormAction*. Para usar *forms* é necessário incluir *FormPolicy* no arquivo de configuração e criar uma sessão de *forms* no domain:
+
+   ``` yml
+   forms: 
+    - my_form
+    ...
+   ```
+
+   Para preencher os slots é necessário criar stories da seguinte forma:
+
+   ``` markdown
+   ## happy path
+    * request_restaurant
+      - restaurant_form
+      - form{"name": "restaurant_form"}
+      - form{"name": null}
+   ```
+
+   O *FormAction* faz com que o bot somente solicite informações ainda não obtidas. Os slots devem ser do tipo *unfeaturized*.
+   
+   Para a utilização do *FormAction* também é necessária a criação de uma classe com o nome do formulário, essa classe deverá ter três metodos, *name*, *required_slots* e *submit*.
+   * **name:** Retorna o nome para indentificação do *form*;
+   * **required_slots:** Retorna uma lista de *slots* do *form*;
+   * **submit:** Função para o que deve ser feito ao final do formulario, depois de todos os dados serem preenchidos.
+
+   Veja o exemplo abaixo:
+
+   ``` python
+   class RestaurantForm(FormAction):
+      """Example of a custom form action"""
+
+      def name(self):
+          # type: () -> Text
+          """Unique identifier of the form"""
+
+          return "restaurant_form"
+
+      @staticmethod
+      def required_slots(tracker):
+          # type: () -> List[Text]
+          """A list of required slots that the form has to fill"""
+
+          return ["cuisine", "num_people", "outdoor_seating",
+                  "preferences", "feedback"]
+
+      def submit(self, dispatcher, tracker, domain):
+          # type: (CollectingDispatcher, Tracker, Dict[Text, Any]) -> List[Dict]
+          """Define what the form has to do
+              after all required slots are filled"""
+
+          # utter submit template
+          dispatcher.utter_template('utter_submit', tracker)
+          return []
+   ```
+
+   Para realizar validações do slot preenchido é necessário sobreescrever o metodo `validate()` com as checagens necessárias.
+
+   Outra forma de tratar de erros é pelas stories, indentificando o comportamento do usuário. Por exemplo, se os usuários conversarem com o bot durante o preenchimento do formulario:
+
+   ``` markdown
+   ## chitchat
+  * request_restaurant
+      - restaurant_form
+      - form{"name": "restaurant_form"}
+  * chitchat
+      - utter_chitchat
+      - restaurant_form
+      - form{"name": null}
+   ```
+
+   Ou caso o usuário queira parar o preenchimento do formulario:
+
+   ``` markdown
+   ## chitchat
+  * request_restaurant
+      - restaurant_form
+      - form{"name": "restaurant_form"}
+  * stop
+      - utter_ask_continue
+  * deny
+      - action_deactivate_form
+      - form{"name": null}
+   ```
+
 
 
 ##### Referências:
