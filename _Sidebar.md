@@ -41,7 +41,9 @@
 - [[Estudo sobre intents eficientes|Intents-Eficientes]]
 - [[Estudo sobre refinamento da Taís|Tais-Refinamento-v2.0]]
 - [[Estudo de ferramentas de edição de conteúdo|estudo-de-ferramentas-de-gerenciamento-de-conteudo]]
+- [[Estudo de Slots e Entidades|Uso-de-slots-e-entidades]]
 - [[Estudo de teste automatizado|Testes-Automatizados]]
+- [[Estudo de Custom Actions|Estudo-sobre-custom-actions]]
 
 ### Manutenção/Desenvolvimento
 
