@@ -40,5 +40,5 @@ Deve acrescentar as intents, stories e actions nos arquivos apropriados.
 
 
 ## Referências
-[RASA Custom Actions](https://rasa.com/docs/core/customactions/)
-[RASA Custom Actions Server](https://rasa.com/docs/platform/dev/custom_actions/)
+* [RASA Custom Actions](https://rasa.com/docs/core/customactions/)
+* [RASA Custom Actions Server](https://rasa.com/docs/platform/dev/custom_actions/)
