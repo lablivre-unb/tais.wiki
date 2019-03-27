@@ -4,7 +4,7 @@
 * Os IDs apresentados representam beta testers e a identidade dos mesmos está disponível na planilha com os contatos (acesso restrito aos membros da equipe)
 
 ## Questionário de feedback do Beta Teste
-* [Resultados da 1a semana de beta](files/ResultadosBETATaisSet2018.pdf)
+* Resultados da 1a semana de beta: [Download do PDF](files/ResultadosBETATaisSet2018.pdf)
 
 ## Pontos de melhoria
 

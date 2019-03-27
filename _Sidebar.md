@@ -53,3 +53,8 @@
 
 - [[Julho 2018 - Setembro 2018|Relatório-de-Entrega-Julho-a-Setembro-2018]]
 - [[Outubro 2018 - Dezembro 2018|Relatório-de-Entrega-Outubro-a-Dezembro-2018]]
+
+## Documentos Legados
+
+- [[Configurações Hubot|config_bot]]
+- [[Live Transfer|config_live_transfer]]
