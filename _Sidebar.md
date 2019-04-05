@@ -44,6 +44,7 @@
 - [[Estudo de Slots e Entidades|Uso-de-slots-e-entidades]]
 - [[Estudo de teste automatizado|Testes-Automatizados]]
 - [[Estudo de Custom Actions|Estudo-sobre-custom-actions]]
+- [[Estudo de Interação|Estudo-de-Interação]]
 
 ### Manutenção/Desenvolvimento
 
