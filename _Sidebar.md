@@ -50,6 +50,7 @@
 ### Manutenção/Desenvolvimento
 
 - [[Habilitar manutenção em beta |Manutenção-Tais]]
+- [[Configurar backup do ElasticSearch|Configurar-Backup]]
 
 ### Entregas para o MinC
 
