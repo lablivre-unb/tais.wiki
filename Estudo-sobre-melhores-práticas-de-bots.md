@@ -24,7 +24,7 @@ Muitas das ideias podem ter suas soluções contempladas por um chatbot, mas às
 
 Se sim, é fundamental ter em mente que uma hora ou outra terá um possível usuário que irá criticar e ficará receoso em usar o chatbot, então para isso deve-se contruir estratégias para convencê-lo.
 
-### 5. Os custos do bot valerá a pena?
+### 5. Os custos do bot valerão a pena?
 
 Pensando no bot como produto de sua empresa, é recomendado levar em consideração todo esforço dispendido para o desenvolvimento do bot e se isto valerá a pena, não somente no retorno monetário, mas também de conhecimento agregado.    
 
