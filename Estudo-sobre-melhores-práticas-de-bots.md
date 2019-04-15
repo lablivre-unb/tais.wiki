@@ -118,13 +118,9 @@ No livro Designing Bots[[7]](#referências-bibliográficas) de Amir Shevat, exis
 
 * Personalidade derivada: O que viria a ser algo a mais ao bot, como ele ser divertido, informal, carinhoso, ou coisas assim que tornariam ele um pouco mais atrativo para o público alvo.
 
-##Usuários Ativos
-Saber a quantidade de usuários ativos por um determinado período de tempo é importante para compreender se, por exemplo, a popularidade do bot está crescendo ou não. Isso determina, de certa forma, a eficiência do bot. Se o número de usuários por dia cair muito, pode significar que seu bot não está efetuando as ações para as quais ele foi criado de maneira satisfatória.
-
-##Duração da Conversa
-A duração da conversa pode ser determinada pelo tempo de cada sessão ou número de mensagens enviadas pelo usuário. Isso pode ajudar a estabelecer se é mais fácil para o usuário obter as informações que ele precisa de outra forma que não seja o bot ou se o bot está cumprindo bem o seu papel.
 
 ##Avaliação do Usuário
+
 É muito importante que o usuário tenha a possibilidade de avaliar o bot para que os desenvolvedores possam ter um feedback direto dos usuários e, assim, adaptar o que for necessário. 
 
 ## Fluxo de Conversa
@@ -220,8 +216,24 @@ Quanto aos erros, em [[7]](#referências-bibliográficas), existem 4 categorias 
 
 
 ## Análise de Chatbot
-Para acompanhar o desempenho do bot é importante que os desenvolvedores usem uma plataforma de visualização de dados. Cada métrica do bot deve ser apresentada e deve estar visualmente compreensível para qualquer pessoa que possa ter acesso a tais informações. Para a Taís, por exemplo, estamos utilizando o Kibana porém existem diversas formas de apresentar e visualizar tais dados.
 
+Para acompanhar o desempenho do bot é importante que os desenvolvedores usem uma plataforma de visualização de dados. Cada métrica do bot deve ser apresentada e deve estar visualmente compreensível para qualquer pessoa que possa ter acesso a tais informações. Para a Taís, por exemplo, estamos utilizando o Kibana porém existem diversas formas de apresentar e visualizar tais dados. Alguns parâmetros a serem visualizados são:
+
+  - Usuários Ativos: Saber a quantidade de usuários ativos por um determinado período de tempo é importante para compreender se, por exemplo, a popularidade do bot está crescendo ou não. Isso determina, de certa forma, a eficiência do bot. Se o número de usuários por dia cair muito, pode significar que seu bot não está efetuando as ações para as quais ele foi criado de maneira satisfatória.
+
+  - Duração da Conversa: A duração da conversa pode ser determinada pelo tempo de cada sessão ou número de mensagens enviadas pelo usuário. Isso pode ajudar a estabelecer se é mais fácil para o usuário obter as informações que ele precisa de outra forma que não seja o bot ou se o bot está cumprindo bem o seu papel.
+
+  - Questões não respondidas pelo Bot: Poder visualizar quais questões o Bot está falhando em resolver ajudará a consertar os erros mais rapidamente.
+
+  - Porcentagem das Intents: A partir dessa informação, constata-se quais questões estão sendo mais demandadas.
+
+  - Fluxo de Conversa: O fluxo de conversa ajudará a entender quais caminhos estão sendo feitos pelos usuários e, a partir disso, diversas análises podem ser desenvolvidas.
+
+  - Média de Fallbacks por Sessão: Essa média permitirá que os desenvolvedores vejam se o bot está, de maneira geral, conseguindo atender a seu propósito.
+
+  - Avaliações dos Usuários: A visualização da média das avaliações dos usuários dirá se o Bot está conseguindo atender às expectativas dos usuários de maneira generalizada.
+
+  - Frequência das Palavras Utilizadas pelos Usuários: É importante saber quais são os termos mais usados para que os desenvolvedores do Bot consigam identificar padrões de forma mais ráida e eficiente.
 
 ## Referências Bibliográficas
 
