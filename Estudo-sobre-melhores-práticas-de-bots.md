@@ -41,18 +41,18 @@ Exemplos de <i>Assistants</i> são Alexa, Siri e Cortana. Estes possuem capacida
 
 ### Guide
 
-Nesta cartegoria, o bot pergunta algumas tarefas, guiando o usuário a realiza-las. Ele mostra aos usuários qual deve ser os próximos passos, e caso ocorra algum erro, sugerir outros caminhos para o sucesso.
+Nesta cartegoria, o bot disponibiliza algumas tarefas como opção e guia o usuário a realizá-las. Ele mostra aos usuários quais devem ser os próximos passos e, caso ocorra algum erro, sugere outros caminhos para o sucesso.
 Resumindo, os <i>Guides</i> são dedicados a levar os usuários para seu destino final.
 
 Um exemplo de <i>Guide</i> é o Wase.
 
 ### Consultant
 
-Um pouco além do <i>Guide</i>, o <i>Consultant</i> abrange o <i>user case</i> onde os usuários precisam de uma solução ou argumento para sua problemática de maneira "<i>just in time</i>", e o bot age como um ser humano mostrando o informações e recomendações. A <b><i>Rouana</i></b> se encaixa nesta área.
+Um pouco além do <i>Guide</i>, o <i>Consultant</i> abrange o <i>user case</i> onde os usuários precisam de uma solução ou argumento para sua problemática de maneira "<i>just in time</i>", e o bot age como um ser humano mostrando o informações e recomendações. A <b><i>Taís</i></b> se encaixa nesta área.
 
 ### Colleague
 
-A <i>Colleague</i> é como o <i>Consultant</i>, mas é movida a análises de dados e de compreensão da atual situação, e seu domínio de conhecimento é a organização. Este deve acessar documentos relevantes como planilhas de custos, agendas, planejamento, tudo isso de modo a ajudar gerentes e trabalhadores a tornar o trabalho mais eficiente.
+A <i>Colleague</i> é como o <i>Consultant</i>, mas é movida a partir de análises de dados e compreensão da atual situação, e seu domínio de conhecimento é a organização. Este deve acessar documentos relevantes como planilhas de custos, agendas, planejamento, tudo isso de modo a ajudar gerentes e trabalhadores a tornar o trabalho mais eficiente.
 
 ### Boss
 
@@ -60,7 +60,7 @@ O <i>Boss</i>, como próprio nome diz, delega e manda o ser humano realizar as t
 
 ## Personalidade do Bot
 
-Atribuir uma personalidade ao chatbot em desenvolvimento cria um melhor percepção do objetivo do bot e também como ele irá se comunicar, o tom, humor, estilo de conversa. Claro que assumir que um bot tem vida é um erro, mas saber que uma pessoa irá atribuir uma personalidade a ele querendo ou não, ajuda a construir algo que se relacionará com o usuário de maneira mais natural.[[4]](#referências-bibliográficas)
+Atribuir uma personalidade ao chatbot em desenvolvimento cria um melhor percepção do objetivo do bot e também como ele irá se comunicar, o tom, humor, estilo de conversa. Claro que assumir que um bot tem vida é um erro, mas saber que uma pessoa irá atribuir uma personalidade a ele, ajuda a construir algo que se relacionará com o usuário de maneira mais natural.[[4]](#referências-bibliográficas)
 
 Um bom ponto de partida para gerar uma personalidade é espelhar a do usuário e desenrolar a conversa como se este estivesse falando com alguém próximo, como um amigo, causando um maior engajamento do usuário.
 
@@ -92,9 +92,9 @@ O artigo descreve que associar as <i>personas</i> do bot com o tipo de personali
 
 A discussão sobre gênero e representatividade também atinge a área de chatbots. De acordo com uma pesquisa feita em 2016 por Maxus Survey[[6]](#referências-bibliográficas), apesar de 56% dos bots que possuem gênero serem mulheres, 100% dos bot analisados na área de Direito e Finanças são homens, enquanto aqueles bots que são <i>virtual assistants</i> são comumente mulheres.
 
-Estes que bots que são identificados como mulheres possuem uma personalidade atraente, agem de maneira sedutora e mais aberta, enquanto bots que agem em áreas mais "sérias" são predominantemente masculinos.
+Estes bots que são identificados como mulheres possuem uma personalidade atraente, agem de maneira sedutora e mais aberta, enquanto bots que agem em áreas mais "sérias" são predominantemente masculinos.
 
-Uma tendência para alterar essa estatísticas, seria desenvolver o bot sem gênero, cuidando do tom de voz e sotaques, além de suas atitude. Então, mesmo que o bot tenha voz feminina, suas atitudes não deve remeter aos esteriótipos.
+Uma tendência para alterar essa estatísticas, seria desenvolver o bot sem gênero, cuidando do tom de voz e sotaques, além de suas atitudes. Então, mesmo que o bot tenha voz feminina, suas atitudes não deve remeter aos esteriótipos.
 
 ### Definindo a Persona
 
@@ -116,23 +116,23 @@ No livro Designing Bots[[7]](#referências-bibliográficas) de Amir Shevat, exis
 
 * Valores: Nada mais é que os valores associados ao bot, tais como: entrerter as pessoas, facilitar sua comunicação...
 
-* Personalidade derivada: O que viria a ser algo a mais ao bot, como ele ser divertido, informal, carinhoso, ou coisas assim que tornariam ele uma pouco mais atraente para o público alvo.
+* Personalidade derivada: O que viria a ser algo a mais ao bot, como ele ser divertido, informal, carinhoso, ou coisas assim que tornariam ele um pouco mais atrativo para o público alvo.
 
 ## Fluxo de Conversa
 
-A conversa é o cerne da interação entre o bot e o usuário. Para construí-la, existem várias maneiras, e fica a critério do desenvolvedor. 
+A conversa é o cerne da interação entre o bot e o usuário. Existem várias maneiras para construí-la e fica a critério do desenvolvedor. 
 
-Neste tópico, é descrito algumas práticas que não é consenso, mas já foram experimentadas por outros desenvolvedores.
+Neste tópico, é descrito algumas práticas que não são comumente utilizadas, mas já foram experimentadas por outros desenvolvedores.
 
 ### Desenhando o Fluxo
 
-No estudo de caso de [[8]](#referências-bibliográficas), eles primeiramente desenharam em um quadro brnaco um mapa mental relacionando os objetivos do bot.
+No estudo de caso de [[8]](#referências-bibliográficas), eles primeiramente desenharam em um quadro brandco um mapa mental relacionando os objetivos do bot.
 
 ![Fluxo Inicial](https://user-images.githubusercontent.com/18364727/40591465-47ce24aa-61e8-11e8-89d0-98e78e06924d.jpeg)
 
 [Estágio inicial do fluxo](https://medium.com/swlh/conversational-ui-principles-complete-process-of-designing-a-website-chatbot-d0c2a5fee376)
 
-Feito isso, eles dividiram as partes funcionais e que possuiam algum padrão ou que era muito atrelado ao obejtivo, aqules que eram para caracterizar um diálogo normal, e os que possuiam alguma informação extra. Ao final, esta divisão ficou da seguinte maneira:
+Feito isso, eles dividiram as partes funcionais e que possuiam algum padrão ou que era muito atrelado ao obejtivo, aqules que caracterizavam um diálogo normal, e os que possuiam alguma informação extra. Ao final, esta divisão ficou da seguinte maneira:
 
 * Opening
 
@@ -150,9 +150,9 @@ Feito isso, eles dividiram as partes funcionais e que possuiam algum padrão ou 
 
 E a partir destes blocos, criaram-se os scrips de conversação.
 
-Agora, os artigos [[9]](#referências-bibiográficas) e [[10]](#referências-bibliográficas) falam que diagrama é uma forma de se mostrar como se imagina a interação. Segundo o artigo [[9]](#referências-bibliográficas), uma conversa não deve possuir mais de 3 interações, e modelá-los traz uma visão melhor para a escrita do script.
+Agora, os artigos [[9]](#referências-bibiográficas) e [[10]](#referências-bibliográficas) mostram que diagrama é uma forma de se mostrar como se imagina a interação. Segundo o artigo [[9]](#referências-bibliográficas), uma conversa não deve possuir mais de 3 interações, e modelá-los traz uma visão melhor para a escrita do script.
 
-Os diagramas não possuem padrão para escreve-los, mas um coisa em comum é a diferenciação entre o usuário e o bot.
+Os diagramas não possuem padrão para escrita, mas um coisa em comum é a diferenciação entre o usuário e o bot.
 
 Neste diagrama, ele utiliza a diferenciação tanto por cor, quanto por formato, e mostra quando existe validação e armazenamento de dados.
 
@@ -160,7 +160,7 @@ Neste diagrama, ele utiliza a diferenciação tanto por cor, quanto por formato,
 
 [Fluxo do RestaurantBot](https://chatbotslife.com/dialogflow-restaurant-bot-tutorial-d29b665eb975)
 
-Já nesse caso, não foi definido as validações e armazenamento, mas continuou-se com as ramificações para cada ação que deve ser tomada.
+Já nesse caso, não foram definidas as validações e armazenamento, mas continuou-se com as ramificações para cada ação que deve ser tomada.
 
 ![diagrama2](https://user-images.githubusercontent.com/18364727/40620015-a3d83922-626d-11e8-906d-0784886eca01.png)
 
