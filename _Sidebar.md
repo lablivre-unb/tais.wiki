@@ -52,6 +52,10 @@
 - [[Habilitar manutenção em beta |Manutenção-Tais]]
 - [[Configurar backup do ElasticSearch|Configurar-Backup]]
 
+### Tutoriais
+
+- [[Criando visualizações no Kibana|Criacao-de-visualizacoes]]
+
 ### Entregas para o MinC
 
 - [[Julho 2018 - Setembro 2018|Relatório-de-Entrega-Julho-a-Setembro-2018]]
